@@ -4,19 +4,21 @@ import { useMemo, useRef, useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import { useAnswers } from "@/lib/answers";
 import { buildPrompt } from "@/lib/prompt";
-import { canCopyPrompt } from "@/lib/builder";
+import { canCopyPrompt, hasActiveAnswers } from "@/lib/builder";
 import { fmt } from "@/lib/format";
 import CopyButton from "../CopyButton";
 import ClearDialog from "./ClearDialog";
+import InterviewCard from "./InterviewCard";
 import ToolTabs from "./ToolTabs";
 
 export default function Assemble() {
   const { t, lang } = useI18n();
-  const { answers, clearAll } = useAnswers();
+  const { answers, settings, clearAll } = useAnswers();
   const a = t.assemble;
-  const prompt = useMemo(() => buildPrompt(answers, t), [answers, t]);
+  const prompt = useMemo(() => buildPrompt(answers, t, settings), [answers, t, settings]);
   const unlocked = canCopyPrompt(answers);
   const hasAny = Object.values(answers).some((v) => (v ?? "").trim());
+  const hasVisible = hasActiveAnswers(answers, settings);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [pdfState, setPdfState] = useState<"idle" | "working" | "err">("idle");
   const [live, setLive] = useState("");
@@ -25,7 +27,7 @@ export default function Assemble() {
     setPdfState("working");
     try {
       const { downloadAnswersPdf } = await import("@/lib/pdf");
-      await downloadAnswersPdf(answers, t, lang);
+      await downloadAnswersPdf(answers, t, lang, settings);
       setPdfState("idle");
     } catch {
       setPdfState("err");
@@ -72,7 +74,7 @@ export default function Assemble() {
         <button
           type="button"
           onClick={onPdf}
-          disabled={!hasAny || pdfState === "working"}
+          disabled={!hasVisible || pdfState === "working"}
           aria-busy={pdfState === "working"}
           className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-white/35 px-5 font-medium text-white transition hover:border-orange hover:text-orange disabled:cursor-not-allowed disabled:opacity-50"
         >
@@ -106,6 +108,8 @@ export default function Assemble() {
       </span>
 
       <ToolTabs />
+
+      <InterviewCard />
 
       <ClearDialog
         ref={dialogRef}

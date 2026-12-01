@@ -1,5 +1,13 @@
 import type { Dict, Lang } from "./i18n";
-import { ROUNDS, type Answers, type DisclosureValue } from "./builder";
+import {
+  ROUNDS,
+  type Answers,
+  DEFAULT_SETTINGS,
+  type DisclosureValue,
+  type FieldDef,
+  type Settings,
+  activeModules,
+} from "./builder";
 import { fmt } from "./format";
 
 const NAVY = "#1C192A";
@@ -45,7 +53,14 @@ async function registerFonts(doc: JsPdf): Promise<boolean> {
  * Builds "My Master Brain" as a PDF with the user's answers only (not the prompt)
  * and downloads it. Everything happens in the browser.
  */
-export async function downloadAnswersPdf(answers: Answers, t: Dict, lang: Lang): Promise<void> {
+export async function downloadAnswersPdf(
+  answers: Answers,
+  t: Dict,
+  lang: Lang,
+  settings: Settings = DEFAULT_SETTINGS,
+  /** Set only for the made-up examples in /public/ejemplos. */
+  note?: string,
+): Promise<void> {
   const { jsPDF } = await import("jspdf");
   const doc = new jsPDF({ unit: "pt", format: "letter" });
 
@@ -104,6 +119,12 @@ export async function downloadAnswersPdf(answers: Answers, t: Dict, lang: Lang):
     day: "numeric",
   });
   doc.text(fmt(t.pdf.created, { date }), M, y);
+  if (note) {
+    y += 18;
+    body(11, true);
+    doc.setTextColor(NAVY);
+    doc.text(note, M, y);
+  }
   y += 40;
 
   const ensure = (needed: number) => {
@@ -119,9 +140,13 @@ export async function downloadAnswersPdf(answers: Answers, t: Dict, lang: Lang):
   };
 
   const roundTitles = [t.builder.round1Title, t.builder.round2Title, t.builder.round3Title, t.builder.round4Title];
+  const parts: { title: string; fields: FieldDef[] }[] = [
+    ...ROUNDS.map((r, i) => ({ title: roundTitles[i], fields: r.fields })),
+    ...activeModules(settings).map((m) => ({ title: t.modules[m.key].title, fields: m.fields })),
+  ];
 
-  ROUNDS.forEach((round, i) => {
-    const answered = round.fields.filter((f) => (answers[f.id] ?? "").trim());
+  parts.forEach((part) => {
+    const answered = part.fields.filter((f) => (answers[f.id] ?? "").trim());
     if (!answered.length) return;
 
     ensure(70);
@@ -129,7 +154,7 @@ export async function downloadAnswersPdf(answers: Answers, t: Dict, lang: Lang):
     doc.rect(M, y - 13, 4, 18, "F");
     heading(17);
     doc.setTextColor(NAVY);
-    doc.text(roundTitles[i], M + 14, y);
+    doc.text(part.title, M + 14, y);
     y += 12;
     doc.setDrawColor(MIST);
     doc.setLineWidth(1);
@@ -172,7 +197,7 @@ export async function downloadAnswersPdf(answers: Answers, t: Dict, lang: Lang):
     doc.line(M, H - 44, W - M, H - 44);
     body(8.5);
     doc.setTextColor(INK);
-    doc.text(t.pdf.footer, M, H - 30);
+    doc.text(note ? `${t.pdf.footer}  |  ${note}` : t.pdf.footer, M, H - 30);
     const label = fmt(t.pdf.page, { n: p, total: pages });
     doc.text(label, W - M - doc.getTextWidth(label), H - 30);
   }

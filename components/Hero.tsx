@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { CALENDLY_URL, SHOW_BIU_LOGO } from "@/config/site";
+import { SHOW_BIU_LOGO } from "@/config/site";
 import { useI18n } from "@/lib/i18n";
 
 /** Pulls the expected reply out of the prompt's closing line, for the decorative chat card. */
@@ -43,18 +43,10 @@ export default function Hero() {
               {t.hero.ctaPrimary}
             </a>
             <a
-              href={CALENDLY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-white/35 px-6 py-3 text-base font-medium text-white transition hover:border-orange hover:text-orange"
+              href="#agenda"
+              className="inline-flex min-h-[48px] items-center justify-center rounded-xl border border-white/35 px-6 py-3 text-center text-base font-medium text-white transition hover:border-orange hover:text-orange"
             >
-              <span className="text-center">
-                {t.hero.ctaSecondary}
-                <span className="sr-only"> {t.a11y.newTab}</span>
-                <svg aria-hidden width="14" height="14" viewBox="0 0 14 14" className="ml-2 inline-block align-[-1px]">
-                  <path d="M5 2h7v7M12 2L4.5 9.5M2 5v7h7" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-                </svg>
-              </span>
+              {t.hero.ctaSecondary}
             </a>
           </div>
 

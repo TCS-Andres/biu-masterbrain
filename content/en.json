@@ -27,7 +27,7 @@
     "builder": "Build my Master Brain",
     "a-trabajar": "Put it to work",
     "andres": "Who is Andres?",
-    "agenda": "Book a call"
+    "agenda": "Professional version"
   },
   "hero": {
     "eyebrow": "MasterClass | Aula Virtual SUJIS | Dec 2, 2026",
@@ -35,7 +35,7 @@
     "subhead": "The professional Master Brain for using AI with judgment.",
     "body": "Before you ask AI to write for you, teach it who you are. Build your Master Brain in about 15 minutes, then use it in Claude, ChatGPT or Gemini.",
     "ctaPrimary": "Build my Master Brain",
-    "ctaSecondary": "Book a 30-minute call",
+    "ctaSecondary": "See the professional version",
     "note": "Free. Your answers stay on your device.",
     "credit": "Presented at Aula Virtual SUJIS, Broward International University."
   },
@@ -89,7 +89,62 @@
     "round1Stuck": "Ask a friend or classmate how they would describe the way you talk. Use their words, not the ones you think sound professional.",
     "round2Stuck": "Think of a time you said no, admitted a mistake or gave credit. What were you protecting?",
     "round3Stuck": "If you are a student or between jobs, write who you want to help next. A direction counts.",
-    "round4Stuck": "Think about what would embarrass you if a recruiter, professor or client found it in your work."
+    "round4Stuck": "Think about what would embarrass you if a recruiter, professor or client found it in your work.",
+    "levelLegend": "Choose your version",
+    "levelCoreTitle": "Essential",
+    "levelCoreTime": "About 15 minutes",
+    "levelCoreBody": "The four parts from class. Start here.",
+    "levelFullTitle": "Full",
+    "levelFullTime": "About 40 minutes, at your own pace",
+    "levelFullBody": "The four parts plus your story, your experience, your audience, your goals and your signature.",
+    "examplesLabel": "See a finished example (made up, in Spanish):",
+    "exampleStudent": "Student",
+    "exampleBusiness": "Business",
+    "inviteTitle": "Want to go deeper?",
+    "inviteBody": "The Full version adds optional modules you can answer this week. The more real detail you give it, the less AI has to guess.",
+    "inviteCta": "Switch to the Full version",
+    "inviteSaved": "Answers saved in the Full version: {n}. Switch to it to include them in your prompt.",
+    "deepTitle": "Go deeper",
+    "deepIntro": "Every question here is optional. Answer what helps you, skip what does not, and come back when you want.",
+    "deepProgress": "{done} of {total} optional answers",
+    "pathLegend": "Who is this Master Brain for?",
+    "pathPersonal": "For me",
+    "pathPersonalBody": "I am a student or a professional.",
+    "pathBusiness": "For my business",
+    "pathBusinessBody": "I have a business or I am starting one.",
+    "businessPrivacy": "Leave out confidential prices, contracts, revenue and client data. You are going to paste this into an AI tool.",
+    "moduleLabel": "Module {n}",
+    "moduleProgress": "{done} of {total}"
+  },
+  "modules": {
+    "business": {
+      "title": "Your business",
+      "stuck": "Explain it the way you would to a neighbor. If a sentence sounds like a brochure, say it out loud and write that instead."
+    },
+    "story": {
+      "title": "Your story",
+      "stuck": "Start with one scene: a place, a person and a decision. It does not need to be dramatic, it needs to be yours."
+    },
+    "proof": {
+      "title": "Your experience and proof",
+      "stuck": "Class projects, family businesses and volunteering count. Write what you did, not what the job title says."
+    },
+    "audience": {
+      "title": "Who you speak to",
+      "stuck": "Think of one real person you would love to work with, and describe that person without using their name."
+    },
+    "direction": {
+      "title": "Where you are going",
+      "stuck": "If a year feels far away, write what you want to be true in 90 days and grow it from there."
+    },
+    "signature": {
+      "title": "What makes you sound like you",
+      "stuck": "Check your last voice messages. The phrases you repeat there are the ones that sound like you."
+    },
+    "ai": {
+      "title": "Rules for your AI",
+      "stuck": "Think of the last thing AI wrote for you that you had to fix. What would you have asked for from the start?"
+    }
   },
   "fields": {
     "voice_words": {
@@ -150,6 +205,122 @@
       "always": "Always say AI helped",
       "asked": "Say it when asked",
       "caseByCase": "Decide case by case"
+    },
+    "biz_what": {
+      "label": "What is your business called, and what does it do? Explain it in two or three sentences, as if to someone outside your industry.",
+      "placeholder": "Luna Clara Gardens designs and cares for small home gardens..."
+    },
+    "biz_offers": {
+      "label": "List your services or products, with one line for each.",
+      "placeholder": "Monthly maintenance: pruning, watering and cleanup."
+    },
+    "biz_problem": {
+      "label": "What problem do you solve? How does your client feel before and after?",
+      "placeholder": "Before: overwhelmed. After: proud of their home."
+    },
+    "biz_process": {
+      "label": "What is it like to work with you, step by step, from the first contact?",
+      "placeholder": "1. Call. 2. Visit. 3. Written proposal. 4. Work. 5. Follow-up."
+    },
+    "biz_different": {
+      "label": "Why do people choose you instead of another option? Only what is true.",
+      "placeholder": "I answer the same day and I explain everything in Spanish and English."
+    },
+    "biz_promise": {
+      "label": "What do you always promise, and what do you never guarantee?",
+      "placeholder": "I promise punctuality and honesty. I never guarantee results that depend on the weather."
+    },
+    "biz_faq": {
+      "label": "The three questions clients ask you most, with your answer.",
+      "placeholder": ""
+    },
+    "biz_next": {
+      "label": "What do you want people to do after they read something from you?",
+      "placeholder": "Send a message, book a visit, stop by the store"
+    },
+    "story_path": {
+      "label": "What is your story? Tell how you got to what you study or do today.",
+      "placeholder": "I started..., then..., and today..."
+    },
+    "story_turning": {
+      "label": "A moment, a mistake or a person that changed how you think. What did you learn?",
+      "placeholder": ""
+    },
+    "story_beliefs": {
+      "label": "Beliefs, passions or interests that shape how you work. Share only what you want to.",
+      "placeholder": "family, faith, sports, art, community service"
+    },
+    "proof_experience": {
+      "label": "Your jobs, internships, projects or volunteering. Include the place, your role and the real dates.",
+      "placeholder": "Social media volunteer, community library, January to June 2026"
+    },
+    "proof_education": {
+      "label": "Your studies, courses and certifications, with dates.",
+      "placeholder": ""
+    },
+    "proof_results": {
+      "label": "Three achievements you can prove. Use numbers only if they are true.",
+      "placeholder": ""
+    },
+    "proof_skills": {
+      "label": "Tools, skills and languages, with your real level in each one.",
+      "placeholder": "Canva (intermediate), Excel (basic), Spanish (native), English (advanced)"
+    },
+    "aud_ideal": {
+      "label": "Describe your ideal employer or client. Who are they, what do they do and where are they?",
+      "placeholder": ""
+    },
+    "aud_needs": {
+      "label": "What worries or frustrates them before they find you?",
+      "placeholder": ""
+    },
+    "aud_value": {
+      "label": "What do they value most when they choose someone?",
+      "placeholder": "trust, speed, clear communication"
+    },
+    "aud_notfit": {
+      "label": "Who is not a good fit for you? What tells you so?",
+      "placeholder": ""
+    },
+    "dir_goal": {
+      "label": "Your main goal for the next 12 months. Make it specific and measurable.",
+      "placeholder": "Get a digital marketing internship before August"
+    },
+    "dir_future": {
+      "label": "Where do you see yourself in three to five years?",
+      "placeholder": ""
+    },
+    "dir_strengths": {
+      "label": "Your three main strengths, with an example of each one.",
+      "placeholder": ""
+    },
+    "dir_obstacle": {
+      "label": "What could hold you back? Answer honestly.",
+      "placeholder": "trying to do too much at once, fear of public speaking"
+    },
+    "sig_phrases": {
+      "label": "Words or phrases you use a lot.",
+      "placeholder": "step by step, let's keep it simple"
+    },
+    "sig_story": {
+      "label": "A story you often tell about yourself or your work.",
+      "placeholder": ""
+    },
+    "sig_lesson": {
+      "label": "A comparison, lesson or piece of advice you repeat.",
+      "placeholder": ""
+    },
+    "sig_known": {
+      "label": "If people knew you for only one thing, what would it be?",
+      "placeholder": ""
+    },
+    "ai_always": {
+      "label": "What should AI always do when it writes for you?",
+      "placeholder": "Short sentences. Real examples. Give me two options."
+    },
+    "ai_tasks": {
+      "label": "What tasks will you use it for?",
+      "placeholder": "resume, cover letters, interview practice, posts, emails"
     }
   },
   "assemble": {
@@ -173,8 +344,33 @@
     "chatgpt": "ChatGPT",
     "gemini": "Gemini",
     "claudeTip": "In Claude you can save it in a Project.",
-    "chatgptTip": "In ChatGPT you can also save it in Custom Instructions or a Project.",
+    "chatgptTip": "In ChatGPT you can save it in a Project. A long prompt may not fit in Custom Instructions.",
     "geminiTip": "In Gemini you can save it in a Gem."
+  },
+  "interview": {
+    "title": "Would you rather have AI interview you?",
+    "body": "This prompt carries what you already answered and asks AI to go through what is missing, one question at a time. At the end it writes your full Master Brain so you can check it and save it. You can answer out loud with the microphone in your app.",
+    "copy": "Copy the interview prompt",
+    "copied": "Copied",
+    "copiedAnnounce": "Copied. The interview prompt is on your clipboard.",
+    "pending": "Questions left: {n}",
+    "none": "You answered everything. AI will only ask follow-up questions.",
+    "intro": "You are going to interview me to finish my Master Brain: a document that teaches AI who I am before I ask it for anything. Use only what I tell you.",
+    "doneHeading": "WHAT I ALREADY ANSWERED",
+    "nothingYet": "I have not answered anything yet.",
+    "missingHeading": "QUESTIONS YOU STILL NEED TO ASK ME",
+    "nothingMissing": "I answered every question. Ask me up to five follow-up questions where my answers are short or unclear.",
+    "vpQuestion": "Complete this sentence: I help [who] [do what] so that [outcome].",
+    "howHeading": "HOW TO INTERVIEW ME",
+    "how1": "Ask one question at a time and wait for my answer.",
+    "how2": "If my answer is vague, ask me for one concrete example, only once.",
+    "how3": "If I say \"skip\", move on to the next question.",
+    "how4": "Do not ask me for passwords, ID numbers or private data about other people.",
+    "how5": "Do not invent, exaggerate or fill in anything for me.",
+    "how6": "If I say \"write my document\", stop asking and write it with what you have.",
+    "endHeading": "WHEN WE FINISH",
+    "end": "Write my full Master Brain with my own words, with a heading for each of these sections, in this order: {sections}. Leave out any section with no answers. Mark anything unclear with [CHECK]. At the end, add these rules exactly as they are written, and then a list of the claims I should verify.",
+    "closing": "Start now with the first question."
   },
   "clearDialog": {
     "title": "Clear all answers?",
@@ -189,7 +385,8 @@
     "created": "Created on {date}",
     "footer": "The Creative Strategist. Built with Excellence.",
     "page": "Page {n} of {total}",
-    "fileName": "my-master-brain.pdf"
+    "fileName": "my-master-brain.pdf",
+    "exampleNote": "Made-up example. Not a real person or business."
   },
   "prompt": {
     "intro": "You are my personal AI assistant. Before you help me with anything, read my Master Brain below and treat it as the source of truth about who I am. Everything you write for me must come from it.",
@@ -215,6 +412,42 @@
     "disclosureAlways": "Always say AI helped",
     "disclosureAsked": "Say it when asked",
     "disclosureCaseByCase": "Decide case by case",
+    "businessHeading": "MY BUSINESS",
+    "biz_what": "What my business is and does",
+    "biz_offers": "What I offer",
+    "biz_problem": "The problem I solve, before and after",
+    "biz_process": "How we work, step by step",
+    "biz_different": "Why people choose us",
+    "biz_promise": "What we promise and what we never guarantee",
+    "biz_faq": "Frequent questions and our answers",
+    "biz_next": "The next step I want people to take",
+    "storyHeading": "MY STORY",
+    "story_path": "How I got here",
+    "story_turning": "What changed how I think",
+    "story_beliefs": "Beliefs and passions that shape my work",
+    "proofHeading": "MY EXPERIENCE AND PROOF",
+    "proof_experience": "My real experience",
+    "proof_education": "My studies and certifications",
+    "proof_results": "Achievements I can prove",
+    "proof_skills": "Skills, tools and languages, with my real level",
+    "audienceHeading": "WHO I SPEAK TO",
+    "aud_ideal": "My ideal employer or client",
+    "aud_needs": "What worries them before they find me",
+    "aud_value": "What they value most",
+    "aud_notfit": "Who is not a good fit for me",
+    "directionHeading": "WHERE I AM GOING",
+    "dir_goal": "My goal for the next 12 months",
+    "dir_future": "Where I see myself in three to five years",
+    "dir_strengths": "My strengths, with examples",
+    "dir_obstacle": "What could hold me back",
+    "signatureHeading": "WHAT MAKES ME SOUND LIKE ME",
+    "sig_phrases": "Words and phrases I use a lot",
+    "sig_story": "A story I often tell",
+    "sig_lesson": "A comparison, lesson or advice I repeat",
+    "sig_known": "The one thing I want to be known for",
+    "aiHeading": "HOW I WANT YOU TO HELP ME",
+    "ai_always": "What you should always do",
+    "ai_tasks": "Tasks I will use you for",
     "rulesHeading": "RULES",
     "rule1": "Write in my voice, not in generic professional language.",
     "rule2": "Never invent experience, credentials, numbers, dates or quotes. If you need a fact, ask me.",
@@ -231,9 +464,9 @@
     "copiedAnnounce": "Copied. The prompt is on your clipboard.",
     "copyFailed": "Copy did not work. Select the text and copy it by hand.",
     "linkedinTitle": "LinkedIn summary",
-    "linkedinPrompt": "Using my Master Brain, write three versions of my LinkedIn summary, each under 120 words. Use only the facts I give here: [paste your real experience]. Do not invent anything. Mark anything you are unsure about with [CHECK].",
+    "linkedinPrompt": "Using my Master Brain, write three versions of my LinkedIn summary, each under 120 words. Use only the facts in my Master Brain and these: [add your real experience, if it is not there yet]. Do not invent anything. Mark anything you are unsure about with [CHECK].",
     "coverTitle": "Cover letter",
-    "coverPrompt": "Using my Master Brain, draft a cover letter for this role: [paste job description]. Use only my real experience: [paste]. Keep my voice. Ask me questions before writing if you need facts.",
+    "coverPrompt": "Using my Master Brain, draft a cover letter for this role: [paste job description]. Use only the real experience in my Master Brain and this: [add what is missing]. Keep my voice. Ask me questions before writing if you need facts.",
     "interviewTitle": "Interview practice",
     "interviewPrompt": "Act as an interviewer for [role]. Ask me one question at a time. After each answer, tell me what sounded like me and what sounded generic. Never suggest I claim experience I do not have.",
     "postTitle": "Personal brand post",
@@ -252,9 +485,45 @@
     "emailLabel": "Email"
   },
   "agenda": {
-    "title": "Want to talk it through?",
-    "body": "Book a free 30-minute conversation. Bring your Master Brain draft and your questions.",
-    "cta": "Book a 30-minute call",
+    "title": "Do you have a business? Meet the professional version",
+    "body": "The Master Brain on this page is yours, and you can build it on your own. The professional Master Brain is a service: we build it with you from an in-depth interview, so your team and your AI tools work from the same source.",
+    "compareLabel": "What changes",
+    "ownTitle": "On your own",
+    "ownTag": "On this page",
+    "own1": "You answer 14 to 43 questions at your own pace.",
+    "own2": "You get a prompt, a PDF and an AI interview.",
+    "own3": "Best for job search, personal brand and getting started.",
+    "proTitle": "Professional",
+    "proTag": "Built with us",
+    "pro1": "An in-depth interview of one hour or more, guided by about 90 questions.",
+    "pro2": "A written document of about 20 sections, ready for your team and your AI.",
+    "pro3": "Best for businesses that want their brand, their offers and their process in one place.",
+    "sectionsLabel": "See what a professional Master Brain includes",
+    "callTitle": "What the call is for",
+    "callBody": "In an informational call, Andres explains how it works, what it includes and what the next steps would be. It is not a working session on your draft.",
+    "cta": "Book your call",
+    "sections": {
+      "s01": "Purpose of the document",
+      "s02": "The people and the story",
+      "s03": "Company identity",
+      "s04": "Business model",
+      "s05": "Services and products",
+      "s06": "Ideal clients",
+      "s07": "Pricing and revenue",
+      "s08": "Brand voice",
+      "s09": "Philosophy and values",
+      "s10": "Mission and vision",
+      "s11": "Positioning",
+      "s12": "SWOT analysis",
+      "s13": "Goals and roadmap",
+      "s14": "Key messages and frameworks",
+      "s15": "Marketing channels",
+      "s16": "Technology and tools",
+      "s17": "Industries served",
+      "s18": "Process, step by step",
+      "s19": "Frequent questions",
+      "s20": "Instructions for AI"
+    },
     "widgetTitle": "Calendly scheduling calendar",
     "widgetLoading": "Loading the calendar",
     "widgetFailed": "The calendar could not load here. Use the button above to book your call."
@@ -264,6 +533,6 @@
     "signoff": "The Creative Strategist. Built with Excellence.",
     "website": "Website",
     "email": "Email",
-    "calendly": "Book a call"
+    "calendly": "Book an informational call"
   }
 }

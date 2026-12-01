@@ -67,6 +67,11 @@ details > summary::-webkit-details-marker {
   display: none;
 }
 
+/* Only the opened block turns its own plus sign, even when blocks are nested. */
+details[open] > summary .plus {
+  transform: rotate(45deg);
+}
+
 @media print {
   .no-print {
     display: none !important;
