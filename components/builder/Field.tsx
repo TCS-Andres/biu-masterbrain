@@ -7,7 +7,7 @@ import { DISCLOSURE_OPTIONS, type FieldDef } from "@/lib/builder";
 const inputBase =
   "mt-2.5 w-full rounded-xl border border-muted bg-white px-3.5 py-3 text-base text-navy placeholder:text-ink/80 transition focus:border-blue focus:outline-none focus:ring-2 focus:ring-blue/30";
 
-export default function Field({ def }: { def: FieldDef }) {
+export default function Field({ def, hideOptional = false }: { def: FieldDef; hideOptional?: boolean }) {
   const { t } = useI18n();
   const { answers, setAnswer } = useAnswers();
   const copy = t.fields[def.id];
@@ -18,7 +18,7 @@ export default function Field({ def }: { def: FieldDef }) {
     <div>
       <label htmlFor={id} className="flex flex-wrap items-baseline gap-x-2 gap-y-1 font-medium leading-snug text-navy">
         <span>{copy.label}</span>
-        {def.optional && (
+        {def.optional && !hideOptional && (
           <span className="rounded-full bg-mist px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-ink">
             {t.builder.optional}
           </span>

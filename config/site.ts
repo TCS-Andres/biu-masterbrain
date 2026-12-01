@@ -14,6 +14,12 @@ export const CONTACT_EMAIL = "andres@mycreativestrategist.com";
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://biu-masterbrain.vercel.app";
 
+/** Made-up examples, built by scripts/build-examples.ts. */
+export const EXAMPLE_PDFS = {
+  student: "/ejemplos/ejemplo-estudiante.pdf",
+  business: "/ejemplos/ejemplo-negocio.pdf",
+};
+
 /** Search engines stay out unless NEXT_PUBLIC_NOINDEX is explicitly "false". */
 export const NOINDEX = process.env.NEXT_PUBLIC_NOINDEX !== "false";
 

@@ -2,7 +2,7 @@
 
 Single-page site for the MasterClass "Identidad primero, herramientas después: el Master Brain profesional para usar la IA con criterio", presented at Aula Virtual SUJIS, Broward International University, on Wednesday, December 2, 2026.
 
-Visitors read what a Master Brain is, answer a short questionnaire, copy one prompt that loads their Master Brain into Claude, ChatGPT or Gemini, use ready-made prompts, learn who Andres is and can book a 30-minute call.
+Visitors read what a Master Brain is, answer a short questionnaire, copy one prompt that loads their Master Brain into Claude, ChatGPT or Gemini, use ready-made prompts, learn who Andres is and can book an informational call about the professional version.
 
 Everything runs in the browser. There is no database, no accounts and no server-side storage of answers.
 
@@ -57,6 +57,22 @@ To edit or approve the Spanish copy:
 
 TypeScript also checks `es.json` against `en.json`, so `npm run build` fails if the two files drift apart.
 
+## Essential and Full
+
+- **Essential** is the class exercise: four rounds, 11 required answers. It is the default.
+- **Full** adds optional modules (21 questions). Choosing "For my business" adds one more module (8 questions).
+- Only what is on screen goes into the prompt and the PDF. Answers typed in Full stay saved if someone switches back to Essential.
+- The interview prompt carries every answer, asks AI to go through the missing questions one at a time, and then asks it to write the document.
+- The questions live in `lib/builder.ts` (shape) and `content/*.json` (wording). To add one, add its id in both places and its label in the `prompt` block.
+
+## Examples
+
+`public/ejemplos/` holds two made-up Master Brains in Spanish, a student and a business. Their answers are in `scripts/examples/`. Rebuild the PDFs with:
+
+```bash
+npx tsx scripts/build-examples.ts
+```
+
 ## Language switch
 
 - Spanish is the default.
@@ -66,7 +82,7 @@ TypeScript also checks `es.json` against `en.json`, so `npm run build` fails if 
 
 ## Answers and privacy
 
-- All answers are saved in `localStorage` under the single key `biu_masterbrain_v1`.
+- All answers, and the version the visitor picked, are saved in `localStorage` under the single key `biu_masterbrain_v1`.
 - If the browser blocks storage, answers stay in memory for the visit and the page shows a short notice.
 - "Clear all answers" asks for confirmation in a dialog on the page, then wipes the key.
 - The PDF is generated in the browser with jsPDF and contains only the answers, not the prompt.
@@ -113,6 +129,6 @@ Set the environment variables in the Vercel project settings. Web Analytics must
 
 ## Calendly
 
-The "Book a 30-minute call" buttons open https://calendly.com/andres-hdw/30min in a new tab. The inline calendar below the button only loads when that section is close to the screen. If the Calendly script is blocked or never draws, the calendar hides itself and the button stays as the way to book.
+The last section presents the paid, professional Master Brain. Its call is informational: it explains the process and the next steps, it is not a free working session. The booking button opens https://calendly.com/andres-hdw/30min in a new tab. The inline calendar below the button only loads when that section is close to the screen. If the Calendly script is blocked or never draws, the calendar hides itself and the button stays as the way to book.
 
 The Creative Strategist. Built with Excellence.

@@ -3,19 +3,24 @@
 import { useEffect, useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import { useAnswers } from "@/lib/answers";
-import { ROUNDS, countRequired } from "@/lib/builder";
+import { ROUNDS, activeModules, countAnswered, countRequired } from "@/lib/builder";
 import { fmt } from "@/lib/format";
 import Section from "../Section";
 import Round from "./Round";
+import DeepDive from "./DeepDive";
+import DeepInvite from "./DeepInvite";
+import LevelPicker from "./LevelPicker";
 import Assemble from "./Assemble";
 
 export default function Builder() {
   const { t } = useI18n();
-  const { answers, storageOk, saveCount } = useAnswers();
+  const { answers, settings, storageOk, saveCount } = useAnswers();
   const b = t.builder;
   const { done, total } = countRequired(answers);
   const pct = Math.round((done / total) * 100);
   const progressText = fmt(b.progress, { done, total });
+  const full = settings.level === "full";
+  const deep = countAnswered(answers, activeModules(settings).flatMap((m) => m.fields));
 
   // Announce autosave once typing pauses, not on every keystroke.
   const [savedLive, setSavedLive] = useState("");
@@ -39,6 +44,8 @@ export default function Builder() {
         </svg>
         {b.privacy}
       </p>
+
+      <LevelPicker />
 
       <div className="mt-8">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -65,6 +72,7 @@ export default function Builder() {
         >
           <div className="h-full rounded-full bg-orange transition-[width] duration-500" style={{ width: pct + "%" }} />
         </div>
+        {full && <p className="mt-2.5 text-sm text-ink">{fmt(b.deepProgress, deep)}</p>}
         <span className="sr-only" role="status" aria-live="polite">
           {savedLive}
         </span>
@@ -79,6 +87,7 @@ export default function Builder() {
         {ROUNDS.map((r) => (
           <Round key={r.key} round={r} />
         ))}
+        {full ? <DeepDive /> : <DeepInvite />}
         <Assemble />
       </div>
     </Section>

@@ -5,6 +5,7 @@ import { useAnswers } from "@/lib/answers";
 import { countRequired, type RoundDef } from "@/lib/builder";
 import { fmt } from "@/lib/format";
 import Field from "./Field";
+import StuckTip from "./StuckTip";
 
 export default function Round({ round }: { round: RoundDef }) {
   const { t } = useI18n();
@@ -46,21 +47,7 @@ export default function Round({ round }: { round: RoundDef }) {
         ))}
       </div>
 
-      <details className="group mt-8 overflow-hidden rounded-2xl border border-orange/60 bg-orange/[0.07]">
-        <summary className="flex cursor-pointer items-center justify-between gap-3 px-5 py-3.5 font-semibold text-navy">
-          <span className="flex items-center gap-2">
-            <svg aria-hidden width="18" height="18" viewBox="0 0 18 18" className="text-navy">
-              <circle cx="9" cy="9" r="7.5" fill="none" stroke="currentColor" strokeWidth="1.6" />
-              <path d="M7 7a2 2 0 113 1.7c-.6.4-1 .8-1 1.5M9 12.6v.1" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-            </svg>
-            {b.stuck}
-          </span>
-          <span aria-hidden className="text-xl leading-none text-navy transition group-open:rotate-45">
-            +
-          </span>
-        </summary>
-        <p className="border-t border-orange/40 px-5 py-4 leading-relaxed text-navy">{stuck[round.key]}</p>
-      </details>
+      <StuckTip text={stuck[round.key]} />
     </div>
   );
 }
