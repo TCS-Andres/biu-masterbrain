@@ -14,6 +14,9 @@ export const CONTACT_EMAIL = "andres@mycreativestrategist.com";
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://biu-masterbrain.vercel.app";
 
+/** Andres' affiliate link. The note next to it says so, keep both together. */
+export const DICTATION_URL = "https://wisprflow.ai/r?ANDRES500";
+
 /** Made-up examples, built by scripts/build-examples.ts. */
 export const EXAMPLE_PDFS = {
   student: "/ejemplos/ejemplo-estudiante.pdf",

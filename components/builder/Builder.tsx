@@ -9,6 +9,7 @@ import Section from "../Section";
 import Round from "./Round";
 import DeepDive from "./DeepDive";
 import DeepInvite from "./DeepInvite";
+import DictationNote from "./DictationNote";
 import LevelPicker from "./LevelPicker";
 import Assemble from "./Assemble";
 
@@ -46,6 +47,7 @@ export default function Builder() {
       </p>
 
       <LevelPicker />
+      <DictationNote />
 
       <div className="mt-8">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
