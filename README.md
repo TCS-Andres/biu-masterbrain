@@ -73,6 +73,10 @@ TypeScript also checks `es.json` against `en.json`, so `npm run build` fails if 
 npx tsx scripts/build-examples.ts
 ```
 
+## Dictation note
+
+A small note in the builder links to Wispr Flow with Andres' affiliate link (`DICTATION_URL` in `config/site.ts`). The text under it discloses that and says it is an outside app. Keep the disclosure if the link stays.
+
 ## Language switch
 
 - Spanish is the default.

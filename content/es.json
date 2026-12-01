@@ -116,6 +116,12 @@
     "moduleLabel": "Módulo {n}",
     "moduleProgress": "{done} de {total}"
   },
+  "dictation": {
+    "title": "¿Prefieres hablar en vez de escribir?",
+    "body": "Andrés dicta con Wispr Flow para ahorrar tiempo. Funciona en Mac, Windows, iPhone y Android.",
+    "cta": "Probar Wispr Flow",
+    "disclosure": "Enlace de afiliado: Andrés puede recibir un beneficio si te registras. Es una app externa con sus propios términos de privacidad. El micrófono de tu teclado también sirve."
+  },
   "modules": {
     "business": {
       "title": "Tu negocio",
