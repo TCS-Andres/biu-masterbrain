@@ -22,3 +22,6 @@ export type BoardQuestion = {
 };
 
 export type PostError = "invalid" | "links" | "duplicate" | "busy" | "unavailable" | "failed";
+
+/** Fired on window after a question is posted, so every board on the page refreshes. */
+export const QUESTION_POSTED_EVENT = "biu:question-posted";

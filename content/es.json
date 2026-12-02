@@ -564,7 +564,12 @@
     "refresh": "Actualizar",
     "loading": "Cargando preguntas…",
     "loadFailed": "No se pudo cargar el tablero. Se intentará de nuevo en unos segundos.",
-    "empty": "Todavía no hay preguntas. Sé la primera persona en preguntar."
+    "empty": "Todavía no hay preguntas. Sé la primera persona en preguntar.",
+    "widgetButton": "Haz una pregunta",
+    "widgetTitle": "Haz tu pregunta",
+    "widgetIntro": "Se publica en el tablero de preguntas de esta página.",
+    "widgetClose": "Cerrar",
+    "widgetSeeBoard": "Ver todas las preguntas"
   },
   "footer": {
     "thanks": "Gracias, Aula Virtual SUJIS y Broward International University, por la invitación.",

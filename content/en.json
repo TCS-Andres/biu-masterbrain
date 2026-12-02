@@ -564,7 +564,12 @@
     "refresh": "Refresh",
     "loading": "Loading questions…",
     "loadFailed": "Couldn't load the board. It will try again in a few seconds.",
-    "empty": "No questions yet. Be the first to ask."
+    "empty": "No questions yet. Be the first to ask.",
+    "widgetButton": "Ask a question",
+    "widgetTitle": "Ask your question",
+    "widgetIntro": "It goes on the questions board on this page.",
+    "widgetClose": "Close",
+    "widgetSeeBoard": "See all questions"
   },
   "footer": {
     "thanks": "Thank you, Aula Virtual SUJIS and Broward International University, for the invitation.",
