@@ -571,6 +571,20 @@
     "widgetClose": "Close",
     "widgetSeeBoard": "See all questions"
   },
+  "gate": {
+    "kicker": "MasterClass · Aula Virtual SUJIS",
+    "title": "Get into the class page",
+    "body": "Enter your name and email to get in. It's free. Here you build your Master Brain and find the class prompts.",
+    "nameLabel": "Your name",
+    "emailLabel": "Your email",
+    "notice": "By entering, you agree that Andres Diaz (The Creative Strategist) may email you about this class and your Master Brain. You can unsubscribe anytime.",
+    "optIn": "I'd also like other emails from The Creative Strategist. Optional.",
+    "submit": "Enter",
+    "sending": "Entering…",
+    "errorName": "Enter your name.",
+    "errorEmail": "Check your email, for example name@email.com.",
+    "privacy": "Andres keeps your name and email for class follow-up. Your questionnaire answers still stay only on your device."
+  },
   "footer": {
     "thanks": "Thank you, Aula Virtual SUJIS and Broward International University, for the invitation.",
     "signoff": "The Creative Strategist. Built with Excellence.",

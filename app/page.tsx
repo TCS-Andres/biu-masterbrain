@@ -11,6 +11,7 @@ import About from "@/components/About";
 import Agenda from "@/components/Agenda";
 import QuestionsBoard from "@/components/QuestionsBoard";
 import AskWidget from "@/components/questions/AskWidget";
+import LeadGate from "@/components/LeadGate";
 import SiteFooter from "@/components/SiteFooter";
 
 export default function Page() {
@@ -38,6 +39,7 @@ export default function Page() {
       </main>
       <SiteFooter />
       <AskWidget />
+      <LeadGate />
     </>
   );
 }

@@ -4,7 +4,7 @@ Single-page site for the MasterClass "Identidad primero, herramientas después: 
 
 Visitors read what a Master Brain is, answer a short questionnaire, copy one prompt that loads their Master Brain into Claude, ChatGPT or Gemini, use ready-made prompts, learn who Andres is, can book an informational call about the professional version, and can post a question on the class questions board.
 
-The questionnaire runs in the browser. There are no accounts and no server-side storage of answers. The only thing the page stores is what people post on the questions board, which is public by design.
+The questionnaire runs in the browser. There are no accounts and no server-side storage of answers. The page stores two things on the server: the name and email people give at the entry wall, and what they post on the questions board, which is public by design.
 
 ## Run it locally
 
@@ -91,6 +91,16 @@ A small note in the builder links to Wispr Flow with Andres' affiliate link (`DI
 - "Clear all answers" asks for confirmation in a dialog on the page, then wipes the key.
 - The PDF is generated in the browser with jsPDF and contains only the answers, not the prompt.
 - Vercel Web Analytics records page views only. The URL is reduced to origin and path before it is sent, and no answers, prompts or field text are ever sent anywhere.
+
+## Entry wall (lead capture)
+
+Before the page, a wall asks for a name and an email. It is lead capture, not a paywall.
+
+- It says Andres may email them about this class and their Master Brain, and that they can unsubscribe anytime. A separate, unchecked box opts them in to other emails from The Creative Strategist.
+- Sign ups go to the TCS-HQ Supabase table `public.class_leads` (HQ migration `0031_class_leads.sql`) through `app/api/leads/route.ts`. The anon key can only insert there; nobody can read leads from a browser. Each row keeps `marketing_opt_in` and `consent_version` (`CONSENT_VERSION` in `lib/lead.ts`), so you know what each person agreed to. Change that version when the wording changes.
+- It never locks anyone out: if saving fails or takes more than 6 seconds, the visitor gets in anyway. The browser remembers it (`biu_masterbrain_entry` in localStorage), so returning visitors skip it.
+- One row per email per class; signing up again from another device is ignored.
+- Names and emails are never logged or sent to analytics.
 
 ## Questions board
 
