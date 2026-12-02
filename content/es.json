@@ -27,7 +27,8 @@
     "builder": "Construye tu Master Brain",
     "a-trabajar": "Ponlo a trabajar",
     "andres": "¿Quién es Andrés?",
-    "agenda": "Versión profesional"
+    "agenda": "Versión profesional",
+    "preguntas": "Preguntas"
   },
   "hero": {
     "eyebrow": "MasterClass | Aula Virtual SUJIS | 2 de diciembre de 2026",
@@ -533,6 +534,37 @@
     "widgetTitle": "Calendario de citas de Calendly",
     "widgetLoading": "Cargando el calendario",
     "widgetFailed": "El calendario no pudo cargar aquí. Usa el botón de arriba para agendar tu llamada."
+  },
+  "questions": {
+    "title": "Tus preguntas para la clase",
+    "body": "Escribe tu pregunta sobre tu Master Brain, tu búsqueda de empleo o cómo auditar la IA. Aparece en el tablero de abajo para que todos la vean, y Andrés las verá durante la sesión de preguntas.",
+    "questionLabel": "Tu pregunta",
+    "questionPlaceholder": "Por ejemplo: ¿cómo uso mi Master Brain para preparar una entrevista?",
+    "count": "{n}/{max}",
+    "nameLabel": "Tu nombre (opcional)",
+    "namePlaceholder": "Como quieres que aparezca",
+    "anonymousLabel": "Publicar como anónimo",
+    "anonymousName": "Anónimo",
+    "privacy": "Tu pregunta, y tu nombre si lo escribes, se verán en esta página. No incluyas datos personales ni enlaces. Esto va aparte de tu Master Brain: tus respuestas del cuestionario siguen solo en tu dispositivo.",
+    "submit": "Enviar pregunta",
+    "sending": "Enviando…",
+    "sent": "Listo. Tu pregunta ya está en el tablero.",
+    "errors": {
+      "invalid": "Escribe una pregunta de 3 a 500 caracteres.",
+      "links": "Quita los enlaces de tu pregunta o de tu nombre.",
+      "duplicate": "Esa pregunta ya está en el tablero.",
+      "busy": "Hay muchas preguntas en este momento. Intenta de nuevo en un minuto.",
+      "unavailable": "El tablero no está disponible en este momento.",
+      "failed": "No se pudo enviar. Intenta de nuevo."
+    },
+    "boardTitle": "Tablero de preguntas",
+    "boardNote": "Las más recientes primero. Se actualiza solo cada 15 segundos.",
+    "oneQuestion": "1 pregunta",
+    "manyQuestions": "{n} preguntas",
+    "refresh": "Actualizar",
+    "loading": "Cargando preguntas…",
+    "loadFailed": "No se pudo cargar el tablero. Se intentará de nuevo en unos segundos.",
+    "empty": "Todavía no hay preguntas. Sé la primera persona en preguntar."
   },
   "footer": {
     "thanks": "Gracias, Aula Virtual SUJIS y Broward International University, por la invitación.",

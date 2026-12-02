@@ -9,6 +9,7 @@ import Builder from "@/components/builder/Builder";
 import PutToWork from "@/components/PutToWork";
 import About from "@/components/About";
 import Agenda from "@/components/Agenda";
+import QuestionsBoard from "@/components/QuestionsBoard";
 import SiteFooter from "@/components/SiteFooter";
 
 export default function Page() {
@@ -29,6 +30,7 @@ export default function Page() {
               <PutToWork />
               <About />
               <Agenda />
+              <QuestionsBoard />
             </div>
           </div>
         </div>
