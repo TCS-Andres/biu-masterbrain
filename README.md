@@ -2,9 +2,9 @@
 
 Single-page site for the MasterClass "Identidad primero, herramientas después: el Master Brain profesional para usar la IA con criterio", presented at Aula Virtual SUJIS, Broward International University, on Wednesday, December 2, 2026.
 
-Visitors read what a Master Brain is, answer a short questionnaire, copy one prompt that loads their Master Brain into Claude, ChatGPT or Gemini, use ready-made prompts, learn who Andres is and can book an informational call about the professional version.
+Visitors read what a Master Brain is, answer a short questionnaire, copy one prompt that loads their Master Brain into Claude, ChatGPT or Gemini, use ready-made prompts, learn who Andres is, can book an informational call about the professional version, and can post a question on the class questions board.
 
-Everything runs in the browser. There is no database, no accounts and no server-side storage of answers.
+The questionnaire runs in the browser. There are no accounts and no server-side storage of answers. The only thing the page stores is what people post on the questions board, which is public by design.
 
 ## Run it locally
 
@@ -92,6 +92,18 @@ A small note in the builder links to Wispr Flow with Andres' affiliate link (`DI
 - The PDF is generated in the browser with jsPDF and contains only the answers, not the prompt.
 - Vercel Web Analytics records page views only. The URL is reduced to origin and path before it is sent, and no answers, prompts or field text are ever sent anywhere.
 
+## Questions board
+
+The last section lets visitors post a question, with a name or anonymously, and shows every question to everyone, newest first. It refreshes every 15 seconds.
+
+- Questions live in the TCS-HQ Supabase project, table `public.class_questions` (HQ migration `0030_class_questions.sql`).
+- The page reads and writes only through its own route, `app/api/questions/route.ts`, with the project's anon key. Row level security lets that key add a question to this board and read visible questions. It cannot edit, delete, hide or backdate one, and it cannot read anything else in HQ.
+- Questions show right away. Links are refused, questions are 3 to 500 characters, the same question twice is refused, and posting is capped at 4 per visitor per minute and 40 per minute for the whole board.
+- To take a question down, set `hidden` to true on its row in the Supabase table editor.
+- No IP address, email or device data is stored. Question text is never sent to analytics or logs.
+- Environment variables: `SUPABASE_URL` and `SUPABASE_ANON_KEY` (see below). Without them the board says it is unavailable and the rest of the page works.
+- The board is tied to one event, `QUESTIONS_EVENT` in `lib/questions.ts`. A new class needs a new event id here and in the table's insert policy.
+
 ## BIU logo
 
 The BIU logo is off by default. BIU is credited in text only.
@@ -114,6 +126,8 @@ When Andres has written permission from Broward International University:
 | --- | --- | --- |
 | `NEXT_PUBLIC_NOINDEX` | `true` | Keeps the page out of search engines. Set it to `false` after the event to allow indexing, then redeploy. |
 | `NEXT_PUBLIC_SITE_URL` | `https://biu-masterbrain.vercel.app` | Public URL used for Open Graph links. |
+| `SUPABASE_URL` | none | TCS-HQ Supabase URL, for the questions board. Server only. |
+| `SUPABASE_ANON_KEY` | none | TCS-HQ anon key, for the questions board. Server only. |
 
 Copy `.env.example` to `.env.local` to set them locally.
 

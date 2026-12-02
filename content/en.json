@@ -27,7 +27,8 @@
     "builder": "Build my Master Brain",
     "a-trabajar": "Put it to work",
     "andres": "Who is Andres?",
-    "agenda": "Professional version"
+    "agenda": "Professional version",
+    "preguntas": "Questions"
   },
   "hero": {
     "eyebrow": "MasterClass | Aula Virtual SUJIS | Dec 2, 2026",
@@ -533,6 +534,37 @@
     "widgetTitle": "Calendly scheduling calendar",
     "widgetLoading": "Loading the calendar",
     "widgetFailed": "The calendar could not load here. Use the button above to book your call."
+  },
+  "questions": {
+    "title": "Your questions for the class",
+    "body": "Write your question about your Master Brain, your job search or how to audit AI. It shows on the board below for everyone to see, and Andres will see them during the Q&A.",
+    "questionLabel": "Your question",
+    "questionPlaceholder": "For example: how do I use my Master Brain to prepare for an interview?",
+    "count": "{n}/{max}",
+    "nameLabel": "Your name (optional)",
+    "namePlaceholder": "How you want it to appear",
+    "anonymousLabel": "Post anonymously",
+    "anonymousName": "Anonymous",
+    "privacy": "Your question, and your name if you add it, will show on this page. Don't include personal details or links. This is separate from your Master Brain: your questionnaire answers still stay only on your device.",
+    "submit": "Send question",
+    "sending": "Sending…",
+    "sent": "Done. Your question is on the board.",
+    "errors": {
+      "invalid": "Write a question between 3 and 500 characters.",
+      "links": "Remove the links from your question or your name.",
+      "duplicate": "That question is already on the board.",
+      "busy": "Lots of questions right now. Try again in a minute.",
+      "unavailable": "The board isn't available right now.",
+      "failed": "Couldn't send it. Try again."
+    },
+    "boardTitle": "Questions board",
+    "boardNote": "Newest first. It refreshes on its own every 15 seconds.",
+    "oneQuestion": "1 question",
+    "manyQuestions": "{n} questions",
+    "refresh": "Refresh",
+    "loading": "Loading questions…",
+    "loadFailed": "Couldn't load the board. It will try again in a few seconds.",
+    "empty": "No questions yet. Be the first to ask."
   },
   "footer": {
     "thanks": "Thank you, Aula Virtual SUJIS and Broward International University, for the invitation.",

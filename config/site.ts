@@ -38,5 +38,6 @@ export const SECTION_IDS = [
   "a-trabajar",
   "andres",
   "agenda",
+  "preguntas",
 ] as const;
 export type SectionId = (typeof SECTION_IDS)[number];
