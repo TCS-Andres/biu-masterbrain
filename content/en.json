@@ -346,7 +346,7 @@
     "tabsLabel": "Where to use your prompt",
     "step1": "Open a new chat.",
     "step2": "Paste your prompt and send it.",
-    "step3": "Wait for the reply 'Master Brain loaded', then ask for what you need.",
+    "step3": "AI writes your Master Brain. Review it, ask for any changes and save it once in a Project or a Gem so it always uses it.",
     "claude": "Claude",
     "chatgpt": "ChatGPT",
     "gemini": "Gemini",
@@ -376,7 +376,7 @@
     "how5": "Do not invent, exaggerate or fill in anything for me.",
     "how6": "If I say \"write my document\", stop asking and write it with what you have.",
     "endHeading": "WHEN WE FINISH",
-    "end": "Write my full Master Brain with my own words, with a heading for each of these sections, in this order: {sections}. Leave out any section with no answers. Mark anything unclear with [CHECK]. At the end, add these rules exactly as they are written, and then a list of the claims I should verify.",
+    "end": "Write my Master Brain with the structure below, using only what I told you.",
     "closing": "Start now with the first question."
   },
   "clearDialog": {
@@ -396,7 +396,7 @@
     "exampleNote": "Made-up example. Not a real person or business."
   },
   "prompt": {
-    "intro": "You are my personal AI assistant. Before you help me with anything, read my Master Brain below and treat it as the source of truth about who I am. Everything you write for me must come from it.",
+    "intro": "You are a brand strategist. Below are my answers to a questionnaire about who I am. Use them to write my Master Brain: a base document that teaches any AI who I am, how I talk, what I offer and what my limits are. I will save it once in my AI tool, in a Claude or ChatGPT Project or a Gemini Gem, so it uses it as context in all my conversations.",
     "voiceHeading": "MY VOICE",
     "voice_words": "Words people use to describe how I speak or write",
     "voice_never": "A phrase I would never say",
@@ -461,7 +461,20 @@
     "rule3": "Stay inside my limits at all times.",
     "rule4": "When you are unsure, ask me first.",
     "rule5": "At the end of anything you write, list the claims I should verify.",
-    "closing": "Reply only with: \"Master Brain loaded. What would you like to work on?\""
+    "buildHeading": "HOW TO WRITE MY MASTER BRAIN",
+    "buildIntro": "Don't copy my answers as they are. Analyze them, organize them and expand on them with judgment, without inventing facts. Write it in the first person, in my voice, with these headings in this order:",
+    "build1": "Summary: one paragraph on who I am, who I help and what makes me different.",
+    "build2": "Who I am: what I do and what drives me, based on what I shared.",
+    "build3": "My value proposition: the main sentence, a one-line version and a 30-second introduction in my voice.",
+    "build4": "Who I talk to: my audience, what worries them and what they value.",
+    "build5": "My voice: 5 to 7 concrete style rules, the words and phrases I do use, the ones I never use, and a sample paragraph written like me.",
+    "build6": "My values in action: each value, how it shows in my work and what it means for the AI.",
+    "build7": "Strengths and proof: what I can show, using only the facts I gave you.",
+    "build8": "Analysis: the patterns you see in my answers, what makes me different, contradictions or gaps, and three concrete opportunities. Present it as your reading, not as facts.",
+    "build9": "My limits: what the AI must never do or claim for me, and the details it must always ask me about.",
+    "build10": "Instructions for AI: how to use this document in every conversation, with the rules below exactly as written.",
+    "buildNote": "If I gave you little for a section, keep it short and mark what's missing with [TO COMPLETE: what's missing]. Short is better than invented. The document should be 2 to 5 pages. End with a list of the claims I should verify.",
+    "closing": "Write my full Master Brain now. At the end, ask me what I want to adjust and explain how to save it once as context: in a Claude or ChatGPT Project, or in a Gemini Gem."
   },
   "work": {
     "title": "Put it to work",

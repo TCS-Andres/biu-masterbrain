@@ -346,7 +346,7 @@
     "tabsLabel": "Dónde usar tu prompt",
     "step1": "Abre un chat nuevo.",
     "step2": "Pega tu prompt y envíalo.",
-    "step3": "Espera la respuesta «Master Brain cargado» y luego pide lo que necesites.",
+    "step3": "La IA escribe tu Master Brain. Revísalo, pide los ajustes que quieras y guárdalo una sola vez en un Proyecto o un Gem para que lo use siempre.",
     "claude": "Claude",
     "chatgpt": "ChatGPT",
     "gemini": "Gemini",
@@ -376,7 +376,7 @@
     "how5": "No inventes, no exageres y no completes nada por mí.",
     "how6": "Si digo \"escribe mi documento\", deja de preguntar y escríbelo con lo que tengas.",
     "endHeading": "CUANDO TERMINEMOS",
-    "end": "Escribe mi Master Brain completo con mis propias palabras, con un título para cada una de estas secciones, en este orden: {sections}. Deja fuera las secciones sin respuestas. Marca con [VERIFICAR] todo lo que no esté claro. Al final, agrega estas reglas tal como están escritas y después una lista de las afirmaciones que debo verificar.",
+    "end": "Escribe mi Master Brain con la estructura de abajo, usando solo lo que te dije.",
     "closing": "Empieza ahora con la primera pregunta."
   },
   "clearDialog": {
@@ -396,7 +396,7 @@
     "exampleNote": "Ejemplo ficticio. No es una persona ni un negocio real."
   },
   "prompt": {
-    "intro": "Eres mi asistente personal de IA. Antes de ayudarme con cualquier cosa, lee mi Master Brain a continuación y tómalo como la fuente de verdad sobre quién soy. Todo lo que escribas para mí debe salir de ahí.",
+    "intro": "Eres un estratega de marca. Abajo están mis respuestas a un cuestionario sobre quién soy. Con ellas vas a escribir mi Master Brain: un documento base que le enseña a cualquier IA quién soy, cómo hablo, qué ofrezco y cuáles son mis límites. Lo voy a guardar una sola vez en mi herramienta de IA, en un Proyecto de Claude o ChatGPT o en un Gem de Gemini, para que lo use como contexto en todas mis conversaciones.",
     "voiceHeading": "MI VOZ",
     "voice_words": "Palabras que la gente usa para describir cómo hablo o escribo",
     "voice_never": "Una frase que nunca diría",
@@ -461,7 +461,20 @@
     "rule3": "Mantente siempre dentro de mis límites.",
     "rule4": "Cuando tengas dudas, pregúntame primero.",
     "rule5": "Al final de todo lo que escribas, haz una lista de las afirmaciones que debo verificar.",
-    "closing": "Responde solo con: \"Master Brain cargado. ¿En qué quieres trabajar?\""
+    "buildHeading": "CÓMO ESCRIBIR MI MASTER BRAIN",
+    "buildIntro": "No copies mis respuestas tal cual. Analízalas, ordénalas y amplíalas con criterio, sin inventar datos. Escríbelo en primera persona, con mi voz, y usa estos títulos en este orden:",
+    "build1": "Resumen: un párrafo sobre quién soy, a quién ayudo y qué me hace distinto.",
+    "build2": "Quién soy: lo que hago y lo que me mueve, a partir de lo que conté.",
+    "build3": "Mi propuesta de valor: la frase principal, una versión de una línea y una presentación de 30 segundos con mi voz.",
+    "build4": "A quién le hablo: mi público, lo que le preocupa y lo que valora.",
+    "build5": "Mi voz: de 5 a 7 reglas de estilo concretas, las palabras y frases que sí uso, las que nunca uso y un párrafo de ejemplo escrito como yo.",
+    "build6": "Mis valores en acción: cada valor, cómo se nota en mi trabajo y qué significa para la IA.",
+    "build7": "Fortalezas y pruebas: lo que puedo demostrar, solo con los datos que te di.",
+    "build8": "Análisis: los patrones que ves en mis respuestas, lo que me hace diferente, las contradicciones o vacíos, y tres oportunidades concretas. Preséntalo como tu lectura, no como hechos.",
+    "build9": "Mis límites: lo que la IA nunca debe hacer ni afirmar por mí y los datos que siempre debe preguntarme.",
+    "build10": "Instrucciones para la IA: cómo usar este documento en cada conversación, con las reglas de abajo tal como están escritas.",
+    "buildNote": "Si te di poca información para una sección, escríbela corta y marca lo que falta con [COMPLETAR: lo que falta]. Mejor corto que inventado. El documento debe tener entre 2 y 5 páginas. Termina con una lista de las afirmaciones que debo verificar.",
+    "closing": "Escribe mi Master Brain completo ahora. Al final, pregúntame qué quiero ajustar y explícame cómo guardarlo una sola vez como contexto: en un Proyecto de Claude o ChatGPT, o en un Gem de Gemini."
   },
   "work": {
     "title": "Ponlo a trabajar",
