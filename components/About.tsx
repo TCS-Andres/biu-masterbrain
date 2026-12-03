@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { CONTACT_EMAIL, WEBSITE_LABEL, WEBSITE_URL } from "@/config/site";
+import { CONTACT_EMAIL, LINKEDIN_LABEL, LINKEDIN_URL, WEBSITE_LABEL, WEBSITE_URL } from "@/config/site";
 import { useI18n } from "@/lib/i18n";
 import Section from "./Section";
 
@@ -36,6 +36,12 @@ export default function About() {
             <li>
               <a href={"mailto:" + CONTACT_EMAIL} className={pill}>
                 <span className="text-ink">{a.emailLabel}:</span> {CONTACT_EMAIL}
+              </a>
+            </li>
+            <li>
+              <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className={pill}>
+                <span className="text-ink">{a.linkedinLabel}:</span> {LINKEDIN_LABEL}
+                <span className="sr-only"> {t.a11y.newTab}</span>
               </a>
             </li>
           </ul>

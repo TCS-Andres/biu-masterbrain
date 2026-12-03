@@ -28,7 +28,8 @@
     "a-trabajar": "Ponlo a trabajar",
     "andres": "¿Quién es Andrés?",
     "agenda": "Versión profesional",
-    "preguntas": "Preguntas"
+    "preguntas": "Preguntas",
+    "opinion": "Tu opinión"
   },
   "hero": {
     "eyebrow": "MasterClass | Aula Virtual SUJIS | 2 de diciembre de 2026",
@@ -38,7 +39,8 @@
     "ctaPrimary": "Construir mi Master Brain",
     "ctaSecondary": "Ver la versión profesional",
     "note": "Gratis. Tus respuestas se quedan en tu dispositivo.",
-    "credit": "Presentado en el Aula Virtual SUJIS de Broward International University."
+    "credit": "Presentado en el Aula Virtual SUJIS de Broward International University.",
+    "feedbackLink": "¿Tomaste la clase? Cuéntale a Andrés cómo te fue"
   },
   "whatIs": {
     "title": "¿Qué es un Master Brain?",
@@ -502,7 +504,8 @@
     "photoAlt": "Andrés Diaz sonriendo con un blazer oscuro.",
     "bio": "Andrés Diaz es el fundador de The Creative Strategist, una consultora en el sur de Florida donde trabaja como CMO fraccional y especialista en IA. Ayuda a negocios y profesionales a usar la IA con su propia voz, sus valores y sus límites, empezando por la identidad antes que las herramientas.",
     "websiteLabel": "Sitio web",
-    "emailLabel": "Correo"
+    "emailLabel": "Correo",
+    "linkedinLabel": "LinkedIn"
   },
   "agenda": {
     "title": "¿Tienes un negocio? Conoce la versión profesional",
@@ -583,6 +586,81 @@
     "widgetIntro": "Se publica en el tablero de preguntas de esta página.",
     "widgetClose": "Cerrar",
     "widgetSeeBoard": "Ver todas las preguntas"
+  },
+  "feedback": {
+    "title": "¿Cómo te fue en la clase?",
+    "body": "Cuéntale a Andrés en un par de minutos qué te sirvió y qué mejorarías. Él lee cada respuesta y la usa para mejorar la próxima clase. Solo la calificación es obligatoria.",
+    "ratingLabel": "¿Qué tan útil fue la clase para ti?",
+    "required": "(obligatorio)",
+    "ratingOf": "{n} de 5, {label}",
+    "ratingLabels": [
+      "Nada útil",
+      "Poco útil",
+      "Algo útil",
+      "Útil",
+      "Muy útil"
+    ],
+    "builtLabel": "¿Ya construiste tu Master Brain?",
+    "built": {
+      "yes": "Sí, ya lo tengo",
+      "started": "Lo empecé",
+      "notyet": "Todavía no"
+    },
+    "usefulLabel": "¿Qué fue lo más útil?",
+    "usefulPlaceholder": "Por ejemplo: entender las cuatro partes, el cuestionario, los prompts para buscar empleo…",
+    "improveLabel": "¿Qué mejorarías o qué te faltó?",
+    "improvePlaceholder": "Por ejemplo: más tiempo para preguntas, más ejemplos, ir más despacio en alguna parte…",
+    "testimonialLabel": "En una o dos frases, ¿qué le dirías a alguien que está pensando tomar esta clase?",
+    "testimonialHint": "Escríbelo como se lo dirías a un amigo. Más abajo eliges si Andrés puede citarlo.",
+    "testimonialPlaceholder": "Escribe con tus palabras qué te llevaste de la clase.",
+    "nameLabel": "Tu nombre (opcional)",
+    "namePlaceholder": "Como quieres que aparezca",
+    "roleLabel": "A qué te dedicas (opcional)",
+    "rolePlaceholder": "Por ejemplo: estudiante de MBA, profesora, dueño de negocio",
+    "quoteLabel": "¿Andrés puede usar tu frase en su sitio web y sus materiales?",
+    "quoteHint": "Solo la frase de arriba, para alguien que está pensando tomar la clase. Tu calificación y tus comentarios son solo para él.",
+    "quote": {
+      "name": "Sí, con mi nombre (y a qué me dedico, si lo escribí)",
+      "anonymous": "Sí, pero sin mi nombre",
+      "no": "No, es solo para Andrés"
+    },
+    "privacy": "Esto le llega solo a Andrés. No se publica en esta página. Tus respuestas del cuestionario del Master Brain siguen solo en tu dispositivo.",
+    "submit": "Enviar mi opinión",
+    "sending": "Enviando…",
+    "count": "{n}/{max}",
+    "errors": {
+      "rating": "Elige una calificación del 1 al 5.",
+      "name": "Escribe tu nombre para que Andrés pueda citarte con él, o elige otra opción.",
+      "invalid": "Revisa tus respuestas: alguna es demasiado larga.",
+      "busy": "Hay muchas respuestas en este momento. Intenta de nuevo en un minuto.",
+      "unavailable": "El formulario no está disponible en este momento.",
+      "failed": "No se pudo enviar. Intenta de nuevo."
+    },
+    "thanksTitle": "¡Gracias! Tu opinión ya le llegó a Andrés.",
+    "thanksBody": "Cada respuesta le ayuda a mejorar la clase.",
+    "again": "¿Quieres cambiar algo? Envía otra respuesta",
+    "linkedin": {
+      "title": "¿Le ayudas en LinkedIn?",
+      "body": "Es opcional. Si la clase te sirvió, una recomendación o una publicación en LinkedIn ayuda a que más personas la encuentren. Elige una, las dos o ninguna.",
+      "recTitle": "Opción 1: escribe una recomendación",
+      "recStep1": "Conéctate con Andrés en LinkedIn. LinkedIn solo deja recomendar a tus contactos.",
+      "recStep2": "En su perfil, toca Más y luego Recomendar.",
+      "recStep3": "Elige cómo se conocen, pega tus palabras y envíala. Andrés la revisa antes de que aparezca en su perfil.",
+      "recLabel": "Tus palabras, listas para pegar",
+      "recPlaceholder": "Escribe aquí qué te llevaste de la clase.",
+      "openProfile": "Abrir el perfil de Andrés",
+      "postTitle": "Opción 2: comparte una publicación",
+      "postBody": "Cuenta qué aprendiste. Para etiquetar a Andrés, escribe @ seguido de su nombre y elígelo de la lista.",
+      "postLabel": "Borrador de la publicación (puedes cambiarlo)",
+      "postDraft": "Tomé la MasterClass de Andrés Diaz y aprendí a construir mi Master Brain: un documento que le enseña a la IA quién soy, cómo hablo y qué no debe hacer nunca.\n\n{words}\n\nSi quieres construir el tuyo: {url}",
+      "postDraftNoWords": "Tomé la MasterClass de Andrés Diaz y aprendí a construir mi Master Brain: un documento que le enseña a la IA quién soy, cómo hablo y qué no debe hacer nunca, para que me ayude sin perder mi voz.\n\nSi quieres construir el tuyo: {url}",
+      "openPost": "Abrir LinkedIn para publicar",
+      "copy": "Copiar",
+      "copied": "Copiado",
+      "copiedAnnounce": "Texto copiado.",
+      "copyFail": "No se pudo copiar. Selecciona el texto y cópialo a mano.",
+      "note": "Nada de esto se envía desde esta página: tú copias, pegas y publicas en LinkedIn."
+    }
   },
   "gate": {
     "kicker": "MasterClass · Aula Virtual SUJIS",

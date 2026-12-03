@@ -10,6 +10,7 @@ import PutToWork from "@/components/PutToWork";
 import About from "@/components/About";
 import Agenda from "@/components/Agenda";
 import QuestionsBoard from "@/components/QuestionsBoard";
+import Feedback from "@/components/Feedback";
 import AskWidget from "@/components/questions/AskWidget";
 import LeadGate from "@/components/LeadGate";
 import SiteFooter from "@/components/SiteFooter";
@@ -33,6 +34,7 @@ export default function Page() {
               <About />
               <Agenda />
               <QuestionsBoard />
+              <Feedback />
             </div>
           </div>
         </div>

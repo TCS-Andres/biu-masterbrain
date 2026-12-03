@@ -28,7 +28,8 @@
     "a-trabajar": "Put it to work",
     "andres": "Who is Andres?",
     "agenda": "Professional version",
-    "preguntas": "Questions"
+    "preguntas": "Questions",
+    "opinion": "Your feedback"
   },
   "hero": {
     "eyebrow": "MasterClass | Aula Virtual SUJIS | Dec 2, 2026",
@@ -38,7 +39,8 @@
     "ctaPrimary": "Build my Master Brain",
     "ctaSecondary": "See the professional version",
     "note": "Free. Your answers stay on your device.",
-    "credit": "Presented at Aula Virtual SUJIS, Broward International University."
+    "credit": "Presented at Aula Virtual SUJIS, Broward International University.",
+    "feedbackLink": "Took the class? Tell Andrés how it went"
   },
   "whatIs": {
     "title": "What is a Master Brain?",
@@ -502,7 +504,8 @@
     "photoAlt": "Andres Diaz smiling in a dark blazer.",
     "bio": "Andres Diaz is the founder of The Creative Strategist, a consultancy in South Florida where he works as a fractional CMO and AI specialist. He helps businesses and professionals use AI with their own voice, values and limits, starting from identity before tools.",
     "websiteLabel": "Website",
-    "emailLabel": "Email"
+    "emailLabel": "Email",
+    "linkedinLabel": "LinkedIn"
   },
   "agenda": {
     "title": "Do you have a business? Meet the professional version",
@@ -583,6 +586,81 @@
     "widgetIntro": "It goes on the questions board on this page.",
     "widgetClose": "Close",
     "widgetSeeBoard": "See all questions"
+  },
+  "feedback": {
+    "title": "How was the class?",
+    "body": "Tell Andrés in a couple of minutes what helped and what you would improve. He reads every answer and uses it to make the next class better. Only the rating is required.",
+    "ratingLabel": "How useful was the class for you?",
+    "required": "(required)",
+    "ratingOf": "{n} out of 5, {label}",
+    "ratingLabels": [
+      "Not useful",
+      "Slightly useful",
+      "Somewhat useful",
+      "Useful",
+      "Very useful"
+    ],
+    "builtLabel": "Have you built your Master Brain yet?",
+    "built": {
+      "yes": "Yes, I have it",
+      "started": "I started it",
+      "notyet": "Not yet"
+    },
+    "usefulLabel": "What was most useful?",
+    "usefulPlaceholder": "For example: understanding the four parts, the questionnaire, the job search prompts…",
+    "improveLabel": "What would you improve, or what was missing?",
+    "improvePlaceholder": "For example: more time for questions, more examples, going slower in one part…",
+    "testimonialLabel": "In one or two sentences, what would you tell someone thinking about taking this class?",
+    "testimonialHint": "Write it the way you would tell a friend. Below, you choose whether Andrés may quote it.",
+    "testimonialPlaceholder": "Write in your own words what you took away from the class.",
+    "nameLabel": "Your name (optional)",
+    "namePlaceholder": "How you want it to appear",
+    "roleLabel": "What you do (optional)",
+    "rolePlaceholder": "For example: MBA student, teacher, business owner",
+    "quoteLabel": "May Andrés use your sentence on his website and materials?",
+    "quoteHint": "Only the sentence above, for someone thinking about taking the class. Your rating and comments are for him only.",
+    "quote": {
+      "name": "Yes, with my name (and what I do, if I wrote it)",
+      "anonymous": "Yes, but without my name",
+      "no": "No, it is just for Andrés"
+    },
+    "privacy": "This goes to Andrés only. It is not posted on this page. Your Master Brain questionnaire answers stay on your device.",
+    "submit": "Send my feedback",
+    "sending": "Sending…",
+    "count": "{n}/{max}",
+    "errors": {
+      "rating": "Choose a rating from 1 to 5.",
+      "name": "Write your name so Andrés can quote you with it, or choose another option.",
+      "invalid": "Check your answers: one of them is too long.",
+      "busy": "There are a lot of answers right now. Try again in a minute.",
+      "unavailable": "The form is not available right now.",
+      "failed": "It could not be sent. Try again."
+    },
+    "thanksTitle": "Thank you! Andrés has your feedback.",
+    "thanksBody": "Every answer helps him improve the class.",
+    "again": "Want to change something? Send another answer",
+    "linkedin": {
+      "title": "Will you help him on LinkedIn?",
+      "body": "It is optional. If the class helped you, a recommendation or a post on LinkedIn helps more people find it. Pick one, both or neither.",
+      "recTitle": "Option 1: write a recommendation",
+      "recStep1": "Connect with Andrés on LinkedIn. LinkedIn only lets you recommend your connections.",
+      "recStep2": "On his profile, tap More, then Recommend.",
+      "recStep3": "Choose how you know each other, paste your words and send it. Andrés reviews it before it shows on his profile.",
+      "recLabel": "Your words, ready to paste",
+      "recPlaceholder": "Write here what you took away from the class.",
+      "openProfile": "Open Andrés' profile",
+      "postTitle": "Option 2: share a post",
+      "postBody": "Tell people what you learned. To tag Andrés, type @ followed by his name and pick him from the list.",
+      "postLabel": "Draft post (you can change it)",
+      "postDraft": "I took Andrés Diaz's MasterClass and learned to build my Master Brain: a document that teaches AI who I am, how I talk and what it must never do.\n\n{words}\n\nIf you want to build yours: {url}",
+      "postDraftNoWords": "I took Andrés Diaz's MasterClass and learned to build my Master Brain: a document that teaches AI who I am, how I talk and what it must never do, so it helps me without losing my voice.\n\nIf you want to build yours: {url}",
+      "openPost": "Open LinkedIn to post",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copiedAnnounce": "Text copied.",
+      "copyFail": "Could not copy. Select the text and copy it by hand.",
+      "note": "None of this is sent from this page: you copy, paste and post on LinkedIn yourself."
+    }
   },
   "gate": {
     "kicker": "MasterClass · Aula Virtual SUJIS",
