@@ -62,15 +62,16 @@ TypeScript also checks `es.json` against `en.json`, so `npm run build` fails if 
 - **Essential** is the class exercise: four rounds, 11 required answers. It is the default.
 - **Full** adds optional modules (21 questions). Choosing "For my business" adds one more module (8 questions).
 - Only what is on screen goes into the prompt and the PDF. Answers typed in Full stay saved if someone switches back to Essential.
-- The interview prompt carries every answer, asks AI to go through the missing questions one at a time, and then asks it to write the document.
+- The copied prompt asks AI to write the Master Brain itself, not just load the answers: it analyzes and expands them into ten sections (summary, who I am, value proposition, audience, voice, values, strengths, analysis, limits, instructions for AI) and tells people to save it once in a Claude or ChatGPT Project or a Gemini Gem.
+- The interview prompt carries every answer, asks AI to go through the missing questions one at a time, and then writes the document with the same ten sections.
 - The questions live in `lib/builder.ts` (shape) and `content/*.json` (wording). To add one, add its id in both places and its label in the `prompt` block.
 
 ## Examples
 
-`public/ejemplos/` holds two made-up Master Brains in Spanish, a student and a business. Their answers are in `scripts/examples/`. Rebuild the PDFs with:
+`public/ejemplos/` holds two made-up Master Brains in Spanish, a student and a business, written the way the page's prompt asks AI to write one: ten sections, including an analysis, with gaps marked `[COMPLETAR]`. Their source answers are in `scripts/examples/*.json`; the finished documents and the design live in `scripts/examples/build_master_brains.py`. Rebuild the PDFs (needs Chrome) with:
 
 ```bash
-npx tsx scripts/build-examples.ts
+python3 scripts/examples/build_master_brains.py
 ```
 
 ## Dictation note
