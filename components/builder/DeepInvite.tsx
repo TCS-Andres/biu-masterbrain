@@ -2,7 +2,7 @@
 
 import { useI18n } from "@/lib/i18n";
 import { useAnswers } from "@/lib/answers";
-import { countAnswered, modulesForPath } from "@/lib/builder";
+import { countAnswered, modulesFor } from "@/lib/builder";
 import { fmt } from "@/lib/format";
 
 /** Shown after Round 4 in the Essential version. */
@@ -10,7 +10,7 @@ export default function DeepInvite() {
   const { t } = useI18n();
   const { answers, settings, setSettings } = useAnswers();
   const b = t.builder;
-  const { done } = countAnswered(answers, modulesForPath(settings.path).flatMap((m) => m.fields));
+  const { done } = countAnswered(answers, modulesFor(settings.profile).flatMap((m) => m.fields));
 
   function onSwitch() {
     setSettings({ level: "full" });

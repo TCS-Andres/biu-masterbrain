@@ -2,23 +2,32 @@
 
 type Option<T extends string> = { value: T; title: string; body: string; meta?: string };
 
-/** Two radio buttons drawn as cards. Native inputs, so arrow keys and screen readers work. */
+/** Radio buttons drawn as cards. Native inputs, so arrow keys and screen readers work. */
 export default function ChoiceCards<T extends string>({
   name,
   legend,
+  hint,
   value,
   options,
   onChange,
 }: {
   name: string;
   legend: string;
-  value: T;
+  hint?: string;
+  /** Null when nothing is picked yet. */
+  value: T | null;
   options: Option<T>[];
   onChange: (v: T) => void;
 }) {
+  const hintId = hint ? name + "-hint" : undefined;
   return (
-    <fieldset>
+    <fieldset aria-describedby={hintId}>
       <legend className="text-sm font-bold text-navy">{legend}</legend>
+      {hint && (
+        <p id={hintId} className="mt-1 text-[15px] text-ink">
+          {hint}
+        </p>
+      )}
       <div className="mt-3 grid gap-3 sm:grid-cols-2">
         {options.map((o) => {
           const on = o.value === value;

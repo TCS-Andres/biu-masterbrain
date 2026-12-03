@@ -57,13 +57,16 @@ To edit or approve the Spanish copy:
 
 TypeScript also checks `es.json` against `en.json`, so `npm run build` fails if the two files drift apart.
 
-## Essential and Full
+## Profiles, Essential and Full
 
-- **Essential** is the class exercise: four rounds, 11 required answers. It is the default.
-- **Full** adds optional modules (21 questions). Choosing "For my business" adds one more module (8 questions).
-- Only what is on screen goes into the prompt and the PDF. Answers typed in Full stay saved if someone switches back to Essential.
-- The copied prompt asks AI to write the Master Brain itself, not just load the answers: it analyzes and expands them into ten sections (summary, who I am, value proposition, audience, voice, values, strengths, analysis, limits, instructions for AI) and tells people to save it once in a Claude or ChatGPT Project or a Gemini Gem.
-- The interview prompt carries every answer, asks AI to go through the missing questions one at a time, and then writes the document with the same ten sections.
+- **Step 1, profile.** Visitors pick Student, Educator, Professional (works for a company) or Entrepreneur. Nothing is picked by default. The profile adds its own first round (4 questions, 2 required), its own deeper module in Full, a profile line and a profile section in the prompt, and one extra rule for AI. It also swaps some labels, placeholders and tips (`profiles.<name>.fields` and `profiles.<name>.stuck` in `content/*.json`). Changing the profile never deletes answers; only the current profile's questions go into the prompt and the PDF.
+- **Step 2, version.** **Essential** is the profile round plus the four class rounds (11 required answers, 13 with a profile). It is the default. **Full** adds the profile's module plus six shared modules (story, proof, audience, direction, signature, AI rules), all optional.
+- **Anything else.** One optional "Anything else?" box sits before the prompt for every profile, in both versions.
+- **Step 3, existing Master Brain (optional).** Visitors can upload a PDF, Word (.docx), .txt or .md file, or paste the text. It is read in the browser (`lib/extract.ts`: pdf.js for PDF, the browser's own unzip for .docx), capped at 60,000 characters and stored in `localStorage` under `biu_masterbrain_existing_v1`. With one loaded, the prompt asks AI to update that document instead of starting over, and the copy button unlocks even before the required answers.
+- pdf.js runs its worker from `/vendor/pdf.worker.min.mjs`, which `scripts/copy-pdf-worker.mjs` copies from `node_modules` before every `dev` and `build`. It is not committed.
+- Before profiles, Full asked "For me" or "For my business". Saved answers with "For my business" open as the Entrepreneur profile.
+- The copied prompt asks AI to write the Master Brain itself, not just load the answers: it analyzes and expands them into ten sections (eleven with a profile: summary, who I am, the profile's section, value proposition, audience, voice, values, strengths, analysis, limits, instructions for AI) and tells people to save it once in a Claude or ChatGPT Project or a Gemini Gem.
+- The interview prompt carries every answer (and the existing Master Brain, if there is one), asks AI to go through the missing questions one at a time, and then writes the document with the same sections.
 - The questions live in `lib/builder.ts` (shape) and `content/*.json` (wording). To add one, add its id in both places and its label in the `prompt` block.
 
 ## Examples
@@ -87,9 +90,9 @@ A small note in the builder links to Wispr Flow with Andres' affiliate link (`DI
 
 ## Answers and privacy
 
-- All answers, and the version the visitor picked, are saved in `localStorage` under the single key `biu_masterbrain_v1`.
+- All answers, the profile and the version the visitor picked are saved in `localStorage` under `biu_masterbrain_v1`. An uploaded or pasted Master Brain is saved under `biu_masterbrain_existing_v1`. Neither is ever sent to a server.
 - If the browser blocks storage, answers stay in memory for the visit and the page shows a short notice.
-- "Clear all answers" asks for confirmation in a dialog on the page, then wipes the key.
+- "Clear all answers" asks for confirmation in a dialog on the page, then wipes both keys.
 - The PDF is generated in the browser with jsPDF and contains only the answers, not the prompt.
 - Vercel Web Analytics records page views only. The URL is reduced to origin and path before it is sent, and no answers, prompts or field text are ever sent anywhere.
 

@@ -3,7 +3,7 @@
 import { SECTION_IDS, type SectionId } from "@/config/site";
 import { useI18n } from "@/lib/i18n";
 import { useAnswers } from "@/lib/answers";
-import { countRequired } from "@/lib/builder";
+import { countRequired, requiredFields } from "@/lib/builder";
 
 export function useNavItems() {
   const { t } = useI18n();
@@ -11,8 +11,8 @@ export function useNavItems() {
 }
 
 export function BuilderCount() {
-  const { answers } = useAnswers();
-  const { done, total } = countRequired(answers);
+  const { answers, settings } = useAnswers();
+  const { done, total } = countRequired(answers, requiredFields(settings.profile));
   const complete = done === total;
   return (
     <span

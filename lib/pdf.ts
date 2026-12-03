@@ -4,10 +4,13 @@ import {
   type Answers,
   DEFAULT_SETTINGS,
   type DisclosureValue,
+  EXTRA_FIELD,
   type FieldDef,
   type Settings,
   activeModules,
+  profileRound,
 } from "./builder";
+import { fieldCopy, roundTitle } from "./copy";
 import { fmt } from "./format";
 
 const NAVY = "#1C192A";
@@ -119,6 +122,10 @@ export async function downloadAnswersPdf(
     day: "numeric",
   });
   doc.text(fmt(t.pdf.created, { date }), M, y);
+  if (settings.profile) {
+    y += 15;
+    doc.text(fmt(t.pdf.profile, { profile: t.profiles[settings.profile].title }), M, y);
+  }
   if (note) {
     y += 18;
     body(11, true);
@@ -139,10 +146,13 @@ export async function downloadAnswersPdf(
     return key === "always" || key === "asked" || key === "caseByCase" ? t.fields.limits_disclosure[key] : v;
   };
 
-  const roundTitles = [t.builder.round1Title, t.builder.round2Title, t.builder.round3Title, t.builder.round4Title];
   const parts: { title: string; fields: FieldDef[] }[] = [
-    ...ROUNDS.map((r, i) => ({ title: roundTitles[i], fields: r.fields })),
+    ...(settings.profile
+      ? [{ title: t.profiles[settings.profile].roundTitle, fields: profileRound(settings.profile) }]
+      : []),
+    ...ROUNDS.map((r) => ({ title: roundTitle(t, r.key), fields: r.fields })),
     ...activeModules(settings).map((m) => ({ title: t.modules[m.key].title, fields: m.fields })),
+    { title: t.extra.title, fields: [EXTRA_FIELD] },
   ];
 
   parts.forEach((part) => {
@@ -167,7 +177,7 @@ export async function downloadAnswersPdf(
 
       body(9.5, true);
       doc.setTextColor(INK);
-      const labelLines = doc.splitTextToSize(t.fields[f.id].label, maxW) as string[];
+      const labelLines = doc.splitTextToSize(fieldCopy(t, settings.profile, f.id).label, maxW) as string[];
       ensure(labelLines.length * 13 + 30);
       for (const l of labelLines) {
         doc.text(l, M, y);

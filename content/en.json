@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Identidad primero, herramientas después | Master Brain",
-    "description": "Build your professional Master Brain in about 15 minutes, then use it in Claude, ChatGPT or Gemini. A MasterClass at Aula Virtual SUJIS, Broward International University.",
+    "description": "Build your professional Master Brain in about 20 minutes, then use it in Claude, ChatGPT or Gemini. A MasterClass at Aula Virtual SUJIS, Broward International University.",
     "ogAlt": "Identity first, tools after. The professional Master Brain for using AI with judgment."
   },
   "a11y": {
@@ -34,7 +34,7 @@
     "eyebrow": "MasterClass | Aula Virtual SUJIS | Dec 2, 2026",
     "title": "Identity first, tools after",
     "subhead": "The professional Master Brain for using AI with judgment.",
-    "body": "Before you ask AI to write for you, teach it who you are. Build your Master Brain in about 15 minutes, then use it in Claude, ChatGPT or Gemini.",
+    "body": "Before you ask AI to write for you, teach it who you are. Build your Master Brain in about 20 minutes, then use it in Claude, ChatGPT or Gemini.",
     "ctaPrimary": "Build my Master Brain",
     "ctaSecondary": "See the professional version",
     "note": "Free. Your answers stay on your device.",
@@ -66,7 +66,7 @@
   },
   "howItWorks": {
     "title": "How it works",
-    "step1": "Answer the questions.",
+    "step1": "Pick your profile and answer the questions.",
     "step2": "Copy your prompt.",
     "step3": "Paste it into your AI and start working."
   },
@@ -91,13 +91,13 @@
     "round2Stuck": "Think of a time you said no, admitted a mistake or gave credit. What were you protecting?",
     "round3Stuck": "If you are a student or between jobs, write who you want to help next. A direction counts.",
     "round4Stuck": "Think about what would embarrass you if a recruiter, professor or client found it in your work.",
-    "levelLegend": "Choose your version",
+    "levelLegend": "Step 2. Choose your version",
     "levelCoreTitle": "Essential",
-    "levelCoreTime": "About 15 minutes",
-    "levelCoreBody": "The four parts from class. Start here.",
+    "levelCoreTime": "About 20 minutes",
+    "levelCoreBody": "Your profile questions and the four parts from class. Start here.",
     "levelFullTitle": "Full",
-    "levelFullTime": "About 40 minutes, at your own pace",
-    "levelFullBody": "The four parts plus your story, your experience, your audience, your goals and your signature.",
+    "levelFullTime": "About 45 minutes, at your own pace",
+    "levelFullBody": "Everything in Essential plus modules on your profile, your story, your experience, your audience, your goals and your signature.",
     "examplesLabel": "See a finished example (made up, in Spanish):",
     "exampleStudent": "Student",
     "exampleBusiness": "Business",
@@ -108,14 +108,191 @@
     "deepTitle": "Go deeper",
     "deepIntro": "Every question here is optional. Answer what helps you, skip what does not, and come back when you want.",
     "deepProgress": "{done} of {total} optional answers",
-    "pathLegend": "Who is this Master Brain for?",
-    "pathPersonal": "For me",
-    "pathPersonalBody": "I am a student or a professional.",
-    "pathBusiness": "For my business",
-    "pathBusinessBody": "I have a business or I am starting one.",
-    "businessPrivacy": "Leave out confidential prices, contracts, revenue and client data. You are going to paste this into an AI tool.",
     "moduleLabel": "Module {n}",
-    "moduleProgress": "{done} of {total}"
+    "moduleProgress": "{done} of {total}",
+    "deepNoProfile": "Pick your profile in Step 1 and a module made for you shows up here."
+  },
+  "profiles": {
+    "legend": "Step 1. What describes you best?",
+    "hint": "The questions adjust to your profile. You can change it anytime and your answers stay.",
+    "student": {
+      "title": "Student",
+      "body": "I'm studying or just graduated.",
+      "roundTitle": "Your studies",
+      "roundStuck": "Think about what you tell your friends about what you study. What you love explaining is what represents you most.",
+      "note": "",
+      "fields": {
+        "voice_audience": {
+          "placeholder": "professors, classmates, recruiters"
+        },
+        "aud_ideal": {
+          "label": "Describe the job, internship or place that would be ideal for you. What does it do and where is it?"
+        },
+        "ai_tasks": {
+          "placeholder": "resume, cover letters, interview practice, exam review, emails"
+        }
+      },
+      "stuck": {}
+    },
+    "educator": {
+      "title": "Educator",
+      "body": "I teach, give classes or train other people.",
+      "roundTitle": "What you teach",
+      "roundStuck": "Think about how you introduce yourself on the first day of class. What you say in those two minutes is a good starting point.",
+      "note": "Leave out your students' names, grades and personal details.",
+      "fields": {
+        "voice_audience": {
+          "placeholder": "students, families, colleagues, administrators"
+        },
+        "vp_who": {
+          "placeholder": "high school students who are afraid of math"
+        },
+        "vp_what": {
+          "placeholder": "understand each topic with examples from their daily life"
+        },
+        "vp_outcome": {
+          "placeholder": "they gain confidence and arrive ready for college"
+        },
+        "limits_never": {
+          "placeholder": "Invent credentials. Use my students' data. Give answers without explaining why."
+        },
+        "limits_ask": {
+          "placeholder": "dates, courses, results, my school's rules"
+        },
+        "proof_experience": {
+          "label": "Where you have taught or worked. Include the place, your role, the courses and the real dates.",
+          "placeholder": "Algebra teacher, high school in Miami, 2015 to today"
+        },
+        "aud_ideal": {
+          "label": "Describe your ideal students or the school where you want to teach."
+        },
+        "aud_needs": {
+          "label": "What worries or frustrates your students, or their families, before they get to you?"
+        },
+        "aud_notfit": {
+          "label": "What kind of course, group or school is not a fit for you? What tells you so?"
+        },
+        "dir_goal": {
+          "placeholder": "Build an online Algebra course for next semester"
+        },
+        "ai_tasks": {
+          "placeholder": "lesson plans, rubrics, examples, emails to families, review materials"
+        }
+      },
+      "stuck": {
+        "vp": "Think about a student who went from not getting it to getting it because of you. What did you do, and what changed for them?",
+        "limits": "Think about what would embarrass you if a student, a family or your principal found it in your materials."
+      }
+    },
+    "professional": {
+      "title": "Professional",
+      "body": "I work for a company or organization.",
+      "roundTitle": "Your role and your company",
+      "roundStuck": "Explain your job the way you would to someone in your family. If it sounds like a job description, say it out loud and write that.",
+      "note": "Use only public information about your company. Leave out customer data, internal pricing, financials and confidential plans. Check whether your company has rules about using AI.",
+      "fields": {
+        "voice_audience": {
+          "placeholder": "clients, my manager, other teams, vendors"
+        },
+        "vp_who": {
+          "placeholder": "the sales team and our company's clients"
+        },
+        "vp_what": {
+          "placeholder": "understand our services with no fine print"
+        },
+        "vp_outcome": {
+          "placeholder": "clients know what they are buying and trust us"
+        },
+        "limits_never": {
+          "placeholder": "Share internal information. Speak for the company without approval. Promise prices or deadlines."
+        },
+        "limits_ask": {
+          "placeholder": "numbers, client names, dates, prices, policies"
+        },
+        "proof_experience": {
+          "label": "Your current and past jobs. Include the company, your title, the real dates and what you achieved."
+        },
+        "aud_ideal": {
+          "label": "Who are your company's clients or users? What do they do and where are they?"
+        },
+        "aud_needs": {
+          "label": "What worries or frustrates them before they come to your company?"
+        },
+        "aud_notfit": {
+          "label": "What kind of client or project is not a fit for your company? What shows it?"
+        },
+        "dir_goal": {
+          "placeholder": "Lead the company's summer campaign"
+        },
+        "ai_tasks": {
+          "placeholder": "emails, reports, presentations, company posts, proposals"
+        }
+      },
+      "stuck": {
+        "voice": "This is your own voice, even if you work for someone else. Your company's voice goes in the \"Your role and your company\" round.",
+        "vp": "Think about who your work helps, inside or outside the company: a client, your manager or another team.",
+        "limits": "Think about what would get you in trouble if your manager, a client or the legal team found it in something you wrote."
+      }
+    },
+    "entrepreneur": {
+      "title": "Entrepreneur",
+      "body": "I own a business, work for myself or I'm starting one.",
+      "roundTitle": "Your business",
+      "roundStuck": "Explain it the way you would to a neighbor. If a sentence sounds like a brochure, say it out loud and write that instead.",
+      "note": "Leave out confidential prices, contracts, revenue and client data. You are going to paste this into an AI tool.",
+      "fields": {
+        "voice_audience": {
+          "placeholder": "clients, vendors, social media followers"
+        },
+        "vp_who": {
+          "placeholder": "families with small homes in Miami"
+        },
+        "vp_what": {
+          "placeholder": "have a beautiful garden with no extra work"
+        },
+        "vp_outcome": {
+          "placeholder": "they enjoy their home without worrying"
+        },
+        "limits_never": {
+          "placeholder": "Promise results. Invent testimonials. Quote prices without asking me."
+        },
+        "limits_ask": {
+          "placeholder": "prices, deadlines, client names, numbers"
+        },
+        "aud_ideal": {
+          "label": "Describe your ideal client. Who are they, what do they do and where are they?"
+        },
+        "dir_goal": {
+          "placeholder": "Land ten steady maintenance clients before June"
+        },
+        "ai_tasks": {
+          "placeholder": "posts, replies to clients, proposals, emails, service descriptions"
+        }
+      },
+      "stuck": {
+        "vp": "Think about your best client. How were things before they found you, and how are they now?",
+        "limits": "Think about what would embarrass you if a client read it on your page or in a message from you."
+      }
+    }
+  },
+  "existing": {
+    "legend": "Step 3. Already have a Master Brain?",
+    "body": "Upload it and AI will improve it with your profile and your new answers, without losing what already works. That way you only answer what you want to add or change.",
+    "upload": "Upload my Master Brain",
+    "types": "PDF, Word (.docx), .txt or .md. Up to 10 MB.",
+    "paste": "Paste the text",
+    "pasteLabel": "Your current Master Brain",
+    "reading": "Reading your file",
+    "loaded": "{name}: {words} words. AI will use it as the starting point.",
+    "loadedPasted": "Pasted text: {words} words. AI will use it as the starting point.",
+    "remove": "Remove",
+    "removed": "Your Master Brain was removed.",
+    "privacy": "Your file is read here, in your browser. It is never uploaded to a server.",
+    "errType": "That file type doesn't work here. Use PDF, Word (.docx), .txt or .md, or paste the text.",
+    "errSize": "That file is over 10 MB. Paste the text or use a smaller file.",
+    "errEmpty": "We couldn't find any text in that file. If it is a scanned PDF, paste the text or attach the file directly in your AI chat.",
+    "errRead": "We couldn't read that file on this device. Paste the text or attach the file directly in your AI chat.",
+    "trimmed": "Your document is very long, so we used the first {n} characters."
   },
   "dictation": {
     "title": "Would you rather talk than type?",
@@ -124,34 +301,60 @@
     "disclosure": "Affiliate link: Andres may get a benefit if you sign up. It is a separate app with its own privacy terms. The microphone on your keyboard works too."
   },
   "modules": {
+    "school": {
+      "title": "Your student life",
+      "stuck": "What you do outside class counts too. Looking after your siblings or helping in the family business says a lot about you.",
+      "note": ""
+    },
+    "teaching": {
+      "title": "Your teaching in depth",
+      "stuck": "Think about the class you enjoy teaching most. What do you do in that class that you would not do in any other?",
+      "note": "Leave out your students' names, grades and personal details."
+    },
+    "company": {
+      "title": "Your company in depth",
+      "stuck": "Look at your company's About page, its posts and its brand guide if it has one. Use its words and add what you see from the inside, with no secrets.",
+      "note": "Use only public information about your company. Leave out customer data, internal pricing, financials and confidential plans. Check whether your company has rules about using AI."
+    },
     "business": {
-      "title": "Your business",
-      "stuck": "Explain it the way you would to a neighbor. If a sentence sounds like a brochure, say it out loud and write that instead."
+      "title": "Your business in depth",
+      "stuck": "Think about the last time a client picked you. What did they say? Their words are worth more than a brochure's.",
+      "note": "Leave out confidential prices, contracts, revenue and client data. You are going to paste this into an AI tool."
     },
     "story": {
       "title": "Your story",
-      "stuck": "Start with one scene: a place, a person and a decision. It does not need to be dramatic, it needs to be yours."
+      "stuck": "Start with one scene: a place, a person and a decision. It does not need to be dramatic, it needs to be yours.",
+      "note": ""
     },
     "proof": {
       "title": "Your experience and proof",
-      "stuck": "Class projects, family businesses and volunteering count. Write what you did, not what the job title says."
+      "stuck": "Class projects, family businesses and volunteering count. Write what you did, not what the job title says.",
+      "note": ""
     },
     "audience": {
       "title": "Who you speak to",
-      "stuck": "Think of one real person you would love to work with, and describe that person without using their name."
+      "stuck": "Think of one real person you would love to work with, and describe that person without using their name.",
+      "note": ""
     },
     "direction": {
       "title": "Where you are going",
-      "stuck": "If a year feels far away, write what you want to be true in 90 days and grow it from there."
+      "stuck": "If a year feels far away, write what you want to be true in 90 days and grow it from there.",
+      "note": ""
     },
     "signature": {
       "title": "What makes you sound like you",
-      "stuck": "Check your last voice messages. The phrases you repeat there are the ones that sound like you."
+      "stuck": "Check your last voice messages. The phrases you repeat there are the ones that sound like you.",
+      "note": ""
     },
     "ai": {
       "title": "Rules for your AI",
-      "stuck": "Think of the last thing AI wrote for you that you had to fix. What would you have asked for from the start?"
+      "stuck": "Think of the last thing AI wrote for you that you had to fix. What would you have asked for from the start?",
+      "note": ""
     }
+  },
+  "extra": {
+    "title": "Anything else",
+    "body": "For every profile. Whatever we didn't ask that your AI should know."
   },
   "fields": {
     "voice_words": {
@@ -328,16 +531,140 @@
     "ai_tasks": {
       "label": "What tasks will you use it for?",
       "placeholder": "resume, cover letters, interview practice, posts, emails"
+    },
+    "stu_program": {
+      "label": "What do you study, where, and how far along are you?",
+      "placeholder": "Business administration, second year, graduating in 2027"
+    },
+    "stu_interests": {
+      "label": "What topics or subjects excite you, and why?",
+      "placeholder": "Digital marketing, because I like understanding why people buy"
+    },
+    "stu_projects": {
+      "label": "A project, assignment or activity you are proud of. Which part did you do?",
+      "placeholder": ""
+    },
+    "stu_ai_rules": {
+      "label": "What rules do your school or professors set on using AI?",
+      "placeholder": "I can use it to study, but not to write my essays."
+    },
+    "edu_teach": {
+      "label": "What do you teach, to whom and where?",
+      "placeholder": "Math to high school students, at a school in Miami"
+    },
+    "edu_credentials": {
+      "label": "Your degrees, certifications and years of experience. Real facts only.",
+      "placeholder": "B.A. in Education (2012), bilingual teaching certification, 11 years in the classroom"
+    },
+    "edu_method": {
+      "label": "How do you teach? Describe your method or your style in class.",
+      "placeholder": "I start with a real-life problem and then explain the formula."
+    },
+    "edu_ai_rules": {
+      "label": "What rules does your school set on AI and on your students' data?",
+      "placeholder": "Approved tools only. Never upload student work with their name on it."
+    },
+    "pro_role": {
+      "label": "What is your job title, and what do you do day to day?",
+      "placeholder": "Marketing coordinator: social media, emails and events"
+    },
+    "pro_company": {
+      "label": "Where do you work, and what does the company do? Explain it in two or three sentences, using public information.",
+      "placeholder": "A travel agency in Miami with 20 employees. It organizes group trips for families and companies."
+    },
+    "pro_company_voice": {
+      "label": "How does your company sound? Words it uses, words it avoids, or its style guide if it has one.",
+      "placeholder": "Warm and upbeat. We say \"travelers\", never \"customers\". No stacked exclamation points."
+    },
+    "pro_ai_rules": {
+      "label": "What does your company say about using AI? What information can't be shared?",
+      "placeholder": "Approved tools only. No client data or internal pricing."
+    },
+    "biz_stage": {
+      "label": "How long has your business been running, and what stage is it in?",
+      "placeholder": "Two years, with steady clients, and I want to grow"
+    },
+    "biz_channels": {
+      "label": "Where do your clients find you today?",
+      "placeholder": "Instagram, referrals, Google"
+    },
+    "stu_courses": {
+      "label": "The classes or courses that have helped you most and what you learned in each one.",
+      "placeholder": ""
+    },
+    "stu_activities": {
+      "label": "Clubs, sports, volunteering, part-time jobs or your family's business. What do you do there?",
+      "placeholder": ""
+    },
+    "stu_feedback": {
+      "label": "What your professors, managers or classmates say about you. Use their words if you can.",
+      "placeholder": "\"Makes hard things easy to understand.\" \"Never leaves anyone behind.\""
+    },
+    "stu_help": {
+      "label": "How do you want AI to help you learn, without doing the work for you?",
+      "placeholder": "Explain topics with examples, quiz me, review my writing"
+    },
+    "edu_courses": {
+      "label": "The courses, topics and levels you know well, in detail.",
+      "placeholder": "Algebra I and II, Geometry, SAT prep"
+    },
+    "edu_outcomes": {
+      "label": "Real results from your students or your programs. Use numbers only if they are true.",
+      "placeholder": ""
+    },
+    "edu_materials": {
+      "label": "The materials you create or use: guides, rubrics, slides, tests or platforms.",
+      "placeholder": "Weekly guides in Google Classroom, project rubrics, short videos"
+    },
+    "edu_challenges": {
+      "label": "What your students struggle with most, and how you help them.",
+      "placeholder": ""
+    },
+    "edu_beyond": {
+      "label": "Other roles: research, publications, talks, tutoring, consulting or leadership at your school.",
+      "placeholder": ""
+    },
+    "pro_offers": {
+      "label": "Your company's main products or services, with one line for each.",
+      "placeholder": ""
+    },
+    "pro_competitors": {
+      "label": "Its main competitors and how your company is different. Only what is true and public.",
+      "placeholder": ""
+    },
+    "pro_messages": {
+      "label": "Your company's mission, values or key messages, the way it says them.",
+      "placeholder": ""
+    },
+    "pro_work": {
+      "label": "What you produce in your role: reports, emails, presentations, posts or proposals.",
+      "placeholder": ""
+    },
+    "pro_team": {
+      "label": "Who you work with and who you write for. Use job titles, not names.",
+      "placeholder": "my marketing manager, the sales team, corporate clients"
+    },
+    "pro_goals": {
+      "label": "Your role's goals or targets this year.",
+      "placeholder": ""
+    },
+    "biz_competitors": {
+      "label": "Who are your competitors, or your clients' other options? How are you different? Only what is true.",
+      "placeholder": "The big landscaping companies: cheaper, but they don't explain anything."
+    },
+    "extra_notes": {
+      "label": "Is there anything else your AI should know about you?",
+      "placeholder": "A special situation, a topic you would rather avoid, or how you like to get feedback"
     }
   },
   "assemble": {
     "previewLabel": "Your Master Brain prompt",
-    "previewEmpty": "Your prompt appears here as you answer the rounds above.",
+    "previewEmpty": "Your prompt appears here as you answer the questions above.",
     "copy": "Copy my prompt",
     "copied": "Copied",
     "copiedAnnounce": "Copied. Your prompt is on your clipboard.",
     "copyFailed": "Copy did not work on this device. Select the text in the preview and copy it by hand.",
-    "locked": "Answer the required questions in Round 1 and Round 4 to unlock your prompt.",
+    "locked": "Answer the required questions in \"Your voice\" and \"Your limits\", or upload your current Master Brain in Step 3, to unlock your prompt.",
     "pdf": "Download my answers (PDF)",
     "pdfWorking": "Preparing your PDF",
     "pdfFailed": "The PDF could not be created on this device. Try again, or use your browser's print option.",
@@ -377,11 +704,13 @@
     "how6": "If I say \"write my document\", stop asking and write it with what you have.",
     "endHeading": "WHEN WE FINISH",
     "end": "Write my Master Brain with the structure below, using only what I told you.",
-    "closing": "Start now with the first question."
+    "closing": "Start now with the first question.",
+    "introExisting": "You are going to interview me to improve my Master Brain: a document that teaches AI who I am before I ask it for anything. My current version is below. If it already answers one of the questions, skip it. Use only what I tell you.",
+    "endExisting": "Write my full, updated Master Brain with the structure below, starting from my current version and what I told you."
   },
   "clearDialog": {
     "title": "Clear all answers?",
-    "body": "This deletes every answer saved on this device. It cannot be undone.",
+    "body": "This deletes every answer saved on this device and the Master Brain you uploaded. It cannot be undone.",
     "confirm": "Yes, clear everything",
     "cancel": "Keep my answers"
   },
@@ -390,6 +719,7 @@
     "subtitle": "Identity first, tools after",
     "event": "MasterClass | Aula Virtual SUJIS | Dec 2, 2026",
     "created": "Created on {date}",
+    "profile": "Profile: {profile}",
     "footer": "The Creative Strategist. Built with Excellence.",
     "page": "Page {n} of {total}",
     "fileName": "my-master-brain.pdf",
@@ -419,7 +749,6 @@
     "disclosureAlways": "Always say AI helped",
     "disclosureAsked": "Say it when asked",
     "disclosureCaseByCase": "Decide case by case",
-    "businessHeading": "MY BUSINESS",
     "biz_what": "What my business is and does",
     "biz_offers": "What I offer",
     "biz_problem": "The problem I solve, before and after",
@@ -428,31 +757,25 @@
     "biz_promise": "What we promise and what we never guarantee",
     "biz_faq": "Frequent questions and our answers",
     "biz_next": "The next step I want people to take",
-    "storyHeading": "MY STORY",
     "story_path": "How I got here",
     "story_turning": "What changed how I think",
     "story_beliefs": "Beliefs and passions that shape my work",
-    "proofHeading": "MY EXPERIENCE AND PROOF",
     "proof_experience": "My real experience",
     "proof_education": "My studies and certifications",
     "proof_results": "Achievements I can prove",
     "proof_skills": "Skills, tools and languages, with my real level",
-    "audienceHeading": "WHO I SPEAK TO",
     "aud_ideal": "My ideal employer or client",
     "aud_needs": "What worries them before they find me",
     "aud_value": "What they value most",
     "aud_notfit": "Who is not a good fit for me",
-    "directionHeading": "WHERE I AM GOING",
     "dir_goal": "My goal for the next 12 months",
     "dir_future": "Where I see myself in three to five years",
     "dir_strengths": "My strengths, with examples",
     "dir_obstacle": "What could hold me back",
-    "signatureHeading": "WHAT MAKES ME SOUND LIKE ME",
     "sig_phrases": "Words and phrases I use a lot",
     "sig_story": "A story I often tell",
     "sig_lesson": "A comparison, lesson or advice I repeat",
     "sig_known": "The one thing I want to be known for",
-    "aiHeading": "HOW I WANT YOU TO HELP ME",
     "ai_always": "What you should always do",
     "ai_tasks": "Tasks I will use you for",
     "rulesHeading": "RULES",
@@ -474,7 +797,85 @@
     "build9": "My limits: what the AI must never do or claim for me, and the details it must always ask me about.",
     "build10": "Instructions for AI: how to use this document in every conversation, with the rules below exactly as written.",
     "buildNote": "If I gave you little for a section, keep it short and mark what's missing with [TO COMPLETE: what's missing]. Short is better than invented. The document should be 2 to 5 pages. End with a list of the claims I should verify.",
-    "closing": "Write my full Master Brain now. At the end, ask me what I want to adjust and explain how to save it once as context: in a Claude or ChatGPT Project, or in a Gemini Gem."
+    "closing": "Write my full Master Brain now. At the end, ask me what I want to adjust and explain how to save it once as context: in a Claude or ChatGPT Project, or in a Gemini Gem.",
+    "stu_program": "What I study, where and how far along I am",
+    "stu_interests": "Topics that excite me and why",
+    "stu_projects": "A project I am proud of and what I did",
+    "stu_ai_rules": "My school's or professors' rules on AI",
+    "edu_teach": "What I teach, to whom and where",
+    "edu_credentials": "My degrees, certifications and experience",
+    "edu_method": "How I teach",
+    "edu_ai_rules": "My school's rules on AI and student data",
+    "pro_role": "My job title and what I do",
+    "pro_company": "My company and what it does",
+    "pro_company_voice": "My company's voice",
+    "pro_ai_rules": "My company's rules on AI and information",
+    "biz_stage": "How long the business has run and its stage",
+    "biz_channels": "Where my clients find me",
+    "stu_courses": "The classes that helped me most and what I learned",
+    "stu_activities": "What I do outside class",
+    "stu_feedback": "What others say about me",
+    "stu_help": "How I want AI to help me learn",
+    "edu_courses": "Courses, topics and levels I know well",
+    "edu_outcomes": "Results I can show",
+    "edu_materials": "Materials I create or use",
+    "edu_challenges": "What my students struggle with and how I help",
+    "edu_beyond": "Other roles",
+    "pro_offers": "The company's products or services",
+    "pro_competitors": "Competitors and how we are different",
+    "pro_messages": "Mission, values and key messages",
+    "pro_work": "What I produce in my role",
+    "pro_team": "Who I work with and who I write for",
+    "pro_goals": "My role's goals this year",
+    "biz_competitors": "My competition and how I am different",
+    "extra_notes": "Anything else",
+    "introUpdate": "You are a brand strategist. I already have a Master Brain: a base document that teaches any AI who I am, how I talk, what I offer and what my limits are. Below is my current version and, if there are any, my new answers to a questionnaire. You are going to update and expand it. I will save it once in my AI tool, in a Claude or ChatGPT Project or a Gemini Gem, so it uses it as context in all my conversations.",
+    "existingHeading": "MY CURRENT MASTER BRAIN",
+    "existingNote": "This is the document you are going to update. If it includes instructions for AI, keep them as part of the document.",
+    "existingStart": "--- START OF MY CURRENT MASTER BRAIN ---",
+    "existingEnd": "--- END OF MY CURRENT MASTER BRAIN ---",
+    "newAnswers": "MY NEW ANSWERS. If any of them conflicts with my current Master Brain, use the new one.",
+    "extraHeading": "ANYTHING ELSE YOU SHOULD KNOW",
+    "updateNote": "Since I already have a Master Brain, give me the full updated document, not just the changes. Keep everything that is still true, even if I didn't repeat it, and put it in the section where it fits best. At the end, add a short list of what you changed and why.",
+    "closingUpdate": "Write my full, updated Master Brain now. At the end, ask me what I want to adjust and remind me to replace the old version wherever I saved it: in a Claude or ChatGPT Project, or in a Gemini Gem.",
+    "profiles": {
+      "student": {
+        "line": "MY PROFILE: Student. I'm studying or just graduated.",
+        "heading": "MY STUDIES",
+        "step": "My studies and my direction: what I study and where, what excites me, my projects and what I want to achieve when I finish.",
+        "rule": "Don't do graded work for me. Help me understand, practice and improve what I write, and respect my professors' rules on AI."
+      },
+      "educator": {
+        "line": "MY PROFILE: Educator. I teach, give classes or train other people.",
+        "heading": "WHAT I TEACH",
+        "step": "What I teach and how I teach it: subjects and levels, my credentials, my method, who I teach and the results I can show.",
+        "rule": "Never use or ask me for my students' names, grades or personal details, and follow my school's rules on AI."
+      },
+      "professional": {
+        "line": "MY PROFILE: Professional. I work for a company or organization.",
+        "heading": "MY ROLE AND MY COMPANY",
+        "step": "My role and my company: my title and what I produce, what the company does, who it serves, its competitors and how it is different. Include the company's voice and explain when I write in the company's voice and when in my own.",
+        "rule": "Never include confidential information about my company, its clients or my coworkers, and follow my company's rules on AI."
+      },
+      "entrepreneur": {
+        "line": "MY PROFILE: Entrepreneur. I own a business, work for myself or I'm starting one.",
+        "heading": "MY BUSINESS",
+        "step": "My business: what it does, what I offer, who I serve, how I work, why clients choose me, my competition and the next step I want clients to take.",
+        "rule": "Never promise prices, deadlines or results I haven't confirmed."
+      }
+    },
+    "modules": {
+      "school": "MY STUDENT LIFE",
+      "teaching": "MY TEACHING IN DEPTH",
+      "company": "MY COMPANY IN DEPTH",
+      "business": "MY BUSINESS IN DEPTH",
+      "story": "MY STORY",
+      "proof": "MY EXPERIENCE AND PROOF",
+      "audience": "WHO I TALK TO",
+      "direction": "MY DIRECTION",
+      "signature": "MY SIGNATURE",
+      "ai": "HOW I WANT YOU TO HELP"
+    }
   },
   "work": {
     "title": "Put it to work",

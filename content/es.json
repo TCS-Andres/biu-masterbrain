@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Identidad primero, herramientas después | Master Brain",
-    "description": "Construye tu Master Brain profesional en unos 15 minutos y úsalo en Claude, ChatGPT o Gemini. Una MasterClass en el Aula Virtual SUJIS de Broward International University.",
+    "description": "Construye tu Master Brain profesional en unos 20 minutos y úsalo en Claude, ChatGPT o Gemini. Una MasterClass en el Aula Virtual SUJIS de Broward International University.",
     "ogAlt": "Identidad primero, herramientas después. El Master Brain profesional para usar la IA con criterio."
   },
   "a11y": {
@@ -34,7 +34,7 @@
     "eyebrow": "MasterClass | Aula Virtual SUJIS | 2 de diciembre de 2026",
     "title": "Identidad primero, herramientas después",
     "subhead": "El Master Brain profesional para usar la IA con criterio.",
-    "body": "Antes de pedirle a la IA que escriba por ti, enséñale quién eres. Construye tu Master Brain en unos 15 minutos y úsalo en Claude, ChatGPT o Gemini.",
+    "body": "Antes de pedirle a la IA que escriba por ti, enséñale quién eres. Construye tu Master Brain en unos 20 minutos y úsalo en Claude, ChatGPT o Gemini.",
     "ctaPrimary": "Construir mi Master Brain",
     "ctaSecondary": "Ver la versión profesional",
     "note": "Gratis. Tus respuestas se quedan en tu dispositivo.",
@@ -66,7 +66,7 @@
   },
   "howItWorks": {
     "title": "Cómo funciona",
-    "step1": "Responde las preguntas.",
+    "step1": "Elige tu perfil y responde las preguntas.",
     "step2": "Copia tu prompt.",
     "step3": "Pégalo en tu IA y ponte a trabajar."
   },
@@ -91,13 +91,13 @@
     "round2Stuck": "Piensa en una vez que dijiste que no, admitiste un error o le diste crédito a alguien. ¿Qué estabas protegiendo?",
     "round3Stuck": "Si estás estudiando o entre trabajos, escribe a quién quieres ayudar después. Una dirección también cuenta.",
     "round4Stuck": "Piensa en qué te daría vergüenza si un reclutador, un profesor o un cliente lo encontrara en tu trabajo.",
-    "levelLegend": "Elige tu versión",
+    "levelLegend": "Paso 2. Elige tu versión",
     "levelCoreTitle": "Esencial",
-    "levelCoreTime": "Unos 15 minutos",
-    "levelCoreBody": "Las cuatro partes de la clase. Empieza aquí.",
+    "levelCoreTime": "Unos 20 minutos",
+    "levelCoreBody": "Las preguntas de tu perfil y las cuatro partes de la clase. Empieza aquí.",
     "levelFullTitle": "Completo",
-    "levelFullTime": "Unos 40 minutos, a tu ritmo",
-    "levelFullBody": "Las cuatro partes más tu historia, tu experiencia, tu público, tu rumbo y tu sello.",
+    "levelFullTime": "Unos 45 minutos, a tu ritmo",
+    "levelFullBody": "Todo lo Esencial más módulos sobre tu perfil, tu historia, tu experiencia, tu público, tu rumbo y tu sello.",
     "examplesLabel": "Mira un ejemplo terminado (ficticio):",
     "exampleStudent": "Estudiante",
     "exampleBusiness": "Negocio",
@@ -108,14 +108,191 @@
     "deepTitle": "Ve más a fondo",
     "deepIntro": "Todas estas preguntas son opcionales. Responde las que te sirvan, salta las que no y vuelve cuando quieras.",
     "deepProgress": "{done} de {total} respuestas opcionales",
-    "pathLegend": "¿Para quién es este Master Brain?",
-    "pathPersonal": "Para mí",
-    "pathPersonalBody": "Estudio o trabajo como profesional.",
-    "pathBusiness": "Para mi negocio",
-    "pathBusinessBody": "Tengo un negocio o lo estoy empezando.",
-    "businessPrivacy": "No incluyas precios confidenciales, contratos, ingresos ni datos de clientes. Vas a pegar esto en una herramienta de IA.",
     "moduleLabel": "Módulo {n}",
-    "moduleProgress": "{done} de {total}"
+    "moduleProgress": "{done} de {total}",
+    "deepNoProfile": "Elige tu perfil en el Paso 1 y aquí aparece un módulo con preguntas hechas para ti."
+  },
+  "profiles": {
+    "legend": "Paso 1. ¿Qué te describe mejor?",
+    "hint": "Las preguntas se ajustan a tu perfil. Puedes cambiarlo cuando quieras y tus respuestas no se borran.",
+    "student": {
+      "title": "Estudiante",
+      "body": "Estudio o me acabo de graduar.",
+      "roundTitle": "Tus estudios",
+      "roundStuck": "Piensa en lo que les cuentas a tus amigos sobre lo que estudias. Lo que te emociona explicar es lo que más te representa.",
+      "note": "",
+      "fields": {
+        "voice_audience": {
+          "placeholder": "profesores, compañeros de clase, reclutadores"
+        },
+        "aud_ideal": {
+          "label": "Describe el trabajo, la práctica o el lugar ideal para ti. ¿Qué hace y dónde está?"
+        },
+        "ai_tasks": {
+          "placeholder": "hoja de vida, cartas, práctica de entrevistas, repasar para exámenes, correos"
+        }
+      },
+      "stuck": {}
+    },
+    "educator": {
+      "title": "Educador",
+      "body": "Enseño, doy clases o capacito a otras personas.",
+      "roundTitle": "Lo que enseñas",
+      "roundStuck": "Piensa en cómo te presentas el primer día de clase. Lo que dices en esos dos minutos es un buen punto de partida.",
+      "note": "No incluyas nombres, notas ni datos de tus estudiantes.",
+      "fields": {
+        "voice_audience": {
+          "placeholder": "estudiantes, familias, colegas, directivos"
+        },
+        "vp_who": {
+          "placeholder": "estudiantes de secundaria que le tienen miedo a las matemáticas"
+        },
+        "vp_what": {
+          "placeholder": "entender cada tema con ejemplos de su vida diaria"
+        },
+        "vp_outcome": {
+          "placeholder": "ganen confianza y lleguen preparados a la universidad"
+        },
+        "limits_never": {
+          "placeholder": "Inventar credenciales. Usar datos de mis estudiantes. Dar respuestas sin explicar el porqué."
+        },
+        "limits_ask": {
+          "placeholder": "fechas, cursos, resultados, reglas de mi institución"
+        },
+        "proof_experience": {
+          "label": "Dónde has enseñado o trabajado. Pon el lugar, tu papel, los cursos y las fechas reales.",
+          "placeholder": "Profesora de Álgebra, colegio en Miami, 2015 a hoy"
+        },
+        "aud_ideal": {
+          "label": "Describe a tus estudiantes ideales o la institución donde quieres enseñar."
+        },
+        "aud_needs": {
+          "label": "¿Qué les preocupa o les frustra a tus estudiantes, o a sus familias, antes de llegar a ti?"
+        },
+        "aud_notfit": {
+          "label": "¿Qué tipo de curso, grupo o institución no es para ti? ¿Qué señales te lo dicen?"
+        },
+        "dir_goal": {
+          "placeholder": "Crear un curso en línea de Álgebra para el próximo semestre"
+        },
+        "ai_tasks": {
+          "placeholder": "planes de clase, rúbricas, ejemplos, correos a familias, materiales de repaso"
+        }
+      },
+      "stuck": {
+        "vp": "Piensa en un estudiante que pasó de no entender a entender gracias a ti. ¿Qué hiciste y qué cambió para esa persona?",
+        "limits": "Piensa en qué te daría vergüenza si un estudiante, una familia o tu director lo encontrara en un material tuyo."
+      }
+    },
+    "professional": {
+      "title": "Profesional",
+      "body": "Trabajo para una empresa u organización.",
+      "roundTitle": "Tu rol y tu empresa",
+      "roundStuck": "Explica tu trabajo como se lo explicarías a alguien de tu familia. Si suena a descripción de puesto, dilo en voz alta y escribe eso.",
+      "note": "Usa solo información pública de tu empresa. No incluyas datos de clientes, precios internos, finanzas ni planes confidenciales. Revisa si tu empresa tiene reglas sobre el uso de la IA.",
+      "fields": {
+        "voice_audience": {
+          "placeholder": "clientes, mi jefe, otros equipos, proveedores"
+        },
+        "vp_who": {
+          "placeholder": "el equipo de ventas y los clientes de mi empresa"
+        },
+        "vp_what": {
+          "placeholder": "entender nuestros servicios sin letra pequeña"
+        },
+        "vp_outcome": {
+          "placeholder": "los clientes sepan qué compran y confíen en nosotros"
+        },
+        "limits_never": {
+          "placeholder": "Compartir información interna. Hablar por la empresa sin aprobación. Prometer precios o plazos."
+        },
+        "limits_ask": {
+          "placeholder": "cifras, nombres de clientes, fechas, precios, políticas"
+        },
+        "proof_experience": {
+          "label": "Tus trabajos actuales y anteriores. Pon la empresa, tu cargo, las fechas reales y lo que lograste."
+        },
+        "aud_ideal": {
+          "label": "¿Quiénes son los clientes o usuarios de tu empresa? ¿Qué hacen y dónde están?"
+        },
+        "aud_needs": {
+          "label": "¿Qué les preocupa o les frustra antes de llegar a tu empresa?"
+        },
+        "aud_notfit": {
+          "label": "¿Qué tipo de cliente o proyecto no es para tu empresa? ¿Qué señales lo muestran?"
+        },
+        "dir_goal": {
+          "placeholder": "Liderar la campaña de verano de la empresa"
+        },
+        "ai_tasks": {
+          "placeholder": "correos, informes, presentaciones, publicaciones de la empresa, propuestas"
+        }
+      },
+      "stuck": {
+        "voice": "Esta es tu voz, aunque trabajes para otros. La voz de tu empresa va en la ronda «Tu rol y tu empresa».",
+        "vp": "Piensa en a quién ayuda tu trabajo, dentro o fuera de la empresa: un cliente, tu jefe u otro equipo.",
+        "limits": "Piensa en qué te metería en problemas si tu jefe, un cliente o el equipo legal lo encontrara en algo que escribiste."
+      }
+    },
+    "entrepreneur": {
+      "title": "Emprendedor",
+      "body": "Tengo un negocio, trabajo por mi cuenta o estoy empezando uno.",
+      "roundTitle": "Tu negocio",
+      "roundStuck": "Explícalo como se lo explicarías a alguien de tu barrio. Si una frase suena a folleto, dila en voz alta y escribe eso.",
+      "note": "No incluyas precios confidenciales, contratos, ingresos ni datos de clientes. Vas a pegar esto en una herramienta de IA.",
+      "fields": {
+        "voice_audience": {
+          "placeholder": "clientes, proveedores, seguidores en redes"
+        },
+        "vp_who": {
+          "placeholder": "familias con casas pequeñas en Miami"
+        },
+        "vp_what": {
+          "placeholder": "tener un jardín bonito sin trabajo extra"
+        },
+        "vp_outcome": {
+          "placeholder": "disfruten su casa sin preocuparse"
+        },
+        "limits_never": {
+          "placeholder": "Prometer resultados. Inventar testimonios. Dar precios sin preguntarme."
+        },
+        "limits_ask": {
+          "placeholder": "precios, plazos, nombres de clientes, cifras"
+        },
+        "aud_ideal": {
+          "label": "Describe a tu cliente ideal. ¿Quién es, qué hace y dónde está?"
+        },
+        "dir_goal": {
+          "placeholder": "Conseguir diez clientes fijos de mantenimiento antes de junio"
+        },
+        "ai_tasks": {
+          "placeholder": "publicaciones, respuestas a clientes, propuestas, correos, descripciones de servicios"
+        }
+      },
+      "stuck": {
+        "vp": "Piensa en tu mejor cliente. ¿Cómo estaba antes de llegar a ti y cómo está ahora?",
+        "limits": "Piensa en qué te daría vergüenza si un cliente lo leyera en tu página o en un mensaje tuyo."
+      }
+    }
+  },
+  "existing": {
+    "legend": "Paso 3. ¿Ya tienes un Master Brain?",
+    "body": "Súbelo y la IA lo va a mejorar con tu perfil y tus respuestas nuevas, sin perder lo que ya está bien. Así solo respondes lo que quieras agregar o cambiar.",
+    "upload": "Subir mi Master Brain",
+    "types": "PDF, Word (.docx), .txt o .md. Máximo 10 MB.",
+    "paste": "Pegar el texto",
+    "pasteLabel": "Tu Master Brain actual",
+    "reading": "Leyendo tu archivo",
+    "loaded": "{name}: {words} palabras. La IA lo va a usar como punto de partida.",
+    "loadedPasted": "Texto pegado: {words} palabras. La IA lo va a usar como punto de partida.",
+    "remove": "Quitar",
+    "removed": "Se quitó tu Master Brain.",
+    "privacy": "Tu archivo se lee aquí, en tu navegador. No se sube a ningún servidor.",
+    "errType": "Ese tipo de archivo no funciona aquí. Usa PDF, Word (.docx), .txt o .md, o pega el texto.",
+    "errSize": "Ese archivo pesa más de 10 MB. Pega el texto o usa un archivo más liviano.",
+    "errEmpty": "No encontramos texto en ese archivo. Si es un PDF escaneado, pega el texto o adjunta el archivo directamente en tu chat de IA.",
+    "errRead": "No pudimos leer ese archivo en este dispositivo. Pega el texto o adjunta el archivo directamente en tu chat de IA.",
+    "trimmed": "Tu documento es muy largo, así que usamos los primeros {n} caracteres."
   },
   "dictation": {
     "title": "¿Prefieres hablar en vez de escribir?",
@@ -124,34 +301,60 @@
     "disclosure": "Enlace de afiliado: Andrés puede recibir un beneficio si te registras. Es una app externa con sus propios términos de privacidad. El micrófono de tu teclado también sirve."
   },
   "modules": {
+    "school": {
+      "title": "Tu vida de estudiante",
+      "stuck": "Lo que haces fuera de clase también cuenta. Cuidar a tus hermanos o ayudar en el negocio familiar dice mucho de ti.",
+      "note": ""
+    },
+    "teaching": {
+      "title": "Tu enseñanza a fondo",
+      "stuck": "Piensa en la clase que más disfrutas dar. ¿Qué haces en esa clase que no harías en ninguna otra?",
+      "note": "No incluyas nombres, notas ni datos de tus estudiantes."
+    },
+    "company": {
+      "title": "Tu empresa a fondo",
+      "stuck": "Mira la página «Nosotros» de tu empresa, sus publicaciones y su guía de marca, si existe. Usa sus palabras y agrega lo que tú ves desde adentro, sin secretos.",
+      "note": "Usa solo información pública de tu empresa. No incluyas datos de clientes, precios internos, finanzas ni planes confidenciales. Revisa si tu empresa tiene reglas sobre el uso de la IA."
+    },
     "business": {
-      "title": "Tu negocio",
-      "stuck": "Explícalo como se lo explicarías a alguien de tu barrio. Si una frase suena a folleto, dila en voz alta y escribe eso."
+      "title": "Tu negocio a fondo",
+      "stuck": "Piensa en la última vez que un cliente te eligió. ¿Qué te dijo? Sus palabras valen más que las de un folleto.",
+      "note": "No incluyas precios confidenciales, contratos, ingresos ni datos de clientes. Vas a pegar esto en una herramienta de IA."
     },
     "story": {
       "title": "Tu historia",
-      "stuck": "Empieza con una escena: un lugar, una persona y una decisión. No tiene que ser dramática, tiene que ser tuya."
+      "stuck": "Empieza con una escena: un lugar, una persona y una decisión. No tiene que ser dramática, tiene que ser tuya.",
+      "note": ""
     },
     "proof": {
       "title": "Tu experiencia y tus pruebas",
-      "stuck": "Los proyectos de clase, los negocios familiares y el voluntariado cuentan. Escribe lo que hiciste, no lo que dice el cargo."
+      "stuck": "Los proyectos de clase, los negocios familiares y el voluntariado cuentan. Escribe lo que hiciste, no lo que dice el cargo.",
+      "note": ""
     },
     "audience": {
       "title": "A quién le hablas",
-      "stuck": "Piensa en una persona real con quien te encantaría trabajar y descríbela sin usar su nombre."
+      "stuck": "Piensa en una persona real con quien te encantaría trabajar y descríbela sin usar su nombre.",
+      "note": ""
     },
     "direction": {
       "title": "Tu rumbo",
-      "stuck": "Si un año se siente lejos, escribe qué quieres que sea cierto en 90 días y parte de ahí."
+      "stuck": "Si un año se siente lejos, escribe qué quieres que sea cierto en 90 días y parte de ahí.",
+      "note": ""
     },
     "signature": {
       "title": "Tu sello",
-      "stuck": "Escucha tus últimos mensajes de voz. Las frases que repites ahí son las que suenan a ti."
+      "stuck": "Escucha tus últimos mensajes de voz. Las frases que repites ahí son las que suenan a ti.",
+      "note": ""
     },
     "ai": {
       "title": "Reglas para tu IA",
-      "stuck": "Piensa en lo último que la IA escribió por ti y tuviste que corregir. ¿Qué le habrías pedido desde el principio?"
+      "stuck": "Piensa en lo último que la IA escribió por ti y tuviste que corregir. ¿Qué le habrías pedido desde el principio?",
+      "note": ""
     }
+  },
+  "extra": {
+    "title": "Algo más",
+    "body": "Para todos los perfiles. Lo que no te preguntamos y tu IA debería saber."
   },
   "fields": {
     "voice_words": {
@@ -328,16 +531,140 @@
     "ai_tasks": {
       "label": "¿Para qué tareas la vas a usar?",
       "placeholder": "hoja de vida, cartas, práctica de entrevistas, publicaciones, correos"
+    },
+    "stu_program": {
+      "label": "¿Qué estudias, dónde y en qué etapa vas?",
+      "placeholder": "Administración de empresas, segundo año, me gradúo en 2027"
+    },
+    "stu_interests": {
+      "label": "¿Qué temas o materias te apasionan y por qué?",
+      "placeholder": "Marketing digital, porque me gusta entender por qué la gente compra"
+    },
+    "stu_projects": {
+      "label": "Un proyecto, trabajo o actividad que te enorgullezca. ¿Qué parte hiciste tú?",
+      "placeholder": ""
+    },
+    "stu_ai_rules": {
+      "label": "¿Qué reglas ponen tu escuela o tus profesores sobre el uso de la IA?",
+      "placeholder": "Puedo usarla para estudiar, pero no para escribir mis ensayos."
+    },
+    "edu_teach": {
+      "label": "¿Qué enseñas, a quién y dónde?",
+      "placeholder": "Matemáticas a estudiantes de secundaria, en un colegio de Miami"
+    },
+    "edu_credentials": {
+      "label": "Tus títulos, certificaciones y años de experiencia. Solo datos reales.",
+      "placeholder": "Licenciatura en Educación (2012), certificación en enseñanza bilingüe, 11 años en el aula"
+    },
+    "edu_method": {
+      "label": "¿Cómo enseñas? Describe tu método o tu estilo en clase.",
+      "placeholder": "Empiezo con un problema de la vida real y después explico la fórmula."
+    },
+    "edu_ai_rules": {
+      "label": "¿Qué reglas tiene tu institución sobre la IA y los datos de tus estudiantes?",
+      "placeholder": "Solo herramientas aprobadas. Nunca subir trabajos de estudiantes con su nombre."
+    },
+    "pro_role": {
+      "label": "¿Cuál es tu cargo y qué haces en el día a día?",
+      "placeholder": "Coordinadora de mercadeo: redes sociales, correos y eventos"
+    },
+    "pro_company": {
+      "label": "¿Dónde trabajas y qué hace la empresa? Explícalo en dos o tres frases, con información pública.",
+      "placeholder": "Una agencia de viajes en Miami con 20 empleados. Organiza viajes en grupo para familias y empresas."
+    },
+    "pro_company_voice": {
+      "label": "¿Cómo suena tu empresa? Palabras que usa, palabras que evita o su guía de estilo, si existe.",
+      "placeholder": "Cercana y alegre. Decimos «viajeros», nunca «clientes». Nada de signos de exclamación seguidos."
+    },
+    "pro_ai_rules": {
+      "label": "¿Qué dice tu empresa sobre el uso de la IA? ¿Qué información no se puede compartir?",
+      "placeholder": "Solo herramientas aprobadas. Nada de datos de clientes ni precios internos."
+    },
+    "biz_stage": {
+      "label": "¿Cuánto tiempo lleva tu negocio y en qué etapa está?",
+      "placeholder": "Dos años, con clientes fijos, y quiero crecer"
+    },
+    "biz_channels": {
+      "label": "¿Dónde te encuentran tus clientes hoy?",
+      "placeholder": "Instagram, recomendaciones, Google"
+    },
+    "stu_courses": {
+      "label": "Las clases o cursos que más te han servido y lo que aprendiste en cada uno.",
+      "placeholder": ""
+    },
+    "stu_activities": {
+      "label": "Clubes, deportes, voluntariado, trabajos de medio tiempo o el negocio de tu familia. ¿Qué haces ahí?",
+      "placeholder": ""
+    },
+    "stu_feedback": {
+      "label": "Lo que tus profesores, jefes o compañeros dicen de ti. Usa sus palabras, si puedes.",
+      "placeholder": "«Explica fácil lo difícil.» «Nunca deja a nadie atrás.»"
+    },
+    "stu_help": {
+      "label": "¿En qué quieres que la IA te ayude a aprender, sin hacer el trabajo por ti?",
+      "placeholder": "Explicarme temas con ejemplos, hacerme preguntas de práctica, revisar mi redacción"
+    },
+    "edu_courses": {
+      "label": "Los cursos, temas y niveles que dominas, con detalle.",
+      "placeholder": "Álgebra I y II, Geometría, preparación para el SAT"
+    },
+    "edu_outcomes": {
+      "label": "Resultados reales de tus estudiantes o tus programas. Usa cifras solo si son ciertas.",
+      "placeholder": ""
+    },
+    "edu_materials": {
+      "label": "Los materiales que creas o usas: guías, rúbricas, presentaciones, exámenes o plataformas.",
+      "placeholder": "Guías semanales en Google Classroom, rúbricas de proyectos, videos cortos"
+    },
+    "edu_challenges": {
+      "label": "Lo que más les cuesta a tus estudiantes y cómo los ayudas.",
+      "placeholder": ""
+    },
+    "edu_beyond": {
+      "label": "Otros roles: investigación, publicaciones, charlas, tutorías, consultoría o liderazgo en tu institución.",
+      "placeholder": ""
+    },
+    "pro_offers": {
+      "label": "Los productos o servicios principales de tu empresa, con una línea para cada uno.",
+      "placeholder": ""
+    },
+    "pro_competitors": {
+      "label": "Sus competidores principales y en qué se diferencia tu empresa. Solo lo que sea cierto y público.",
+      "placeholder": ""
+    },
+    "pro_messages": {
+      "label": "La misión, los valores o los mensajes clave de tu empresa, como ella los dice.",
+      "placeholder": ""
+    },
+    "pro_work": {
+      "label": "Lo que produces en tu cargo: informes, correos, presentaciones, publicaciones o propuestas.",
+      "placeholder": ""
+    },
+    "pro_team": {
+      "label": "Con quién trabajas y para quién escribes. Usa cargos, no nombres.",
+      "placeholder": "mi jefa de mercadeo, el equipo de ventas, clientes corporativos"
+    },
+    "pro_goals": {
+      "label": "Las metas o los indicadores de tu cargo este año.",
+      "placeholder": ""
+    },
+    "biz_competitors": {
+      "label": "¿Quiénes son tus competidores o las otras opciones de tus clientes? ¿En qué eres distinto? Solo lo que sea cierto.",
+      "placeholder": "Las empresas grandes de jardinería: más baratas, pero no explican nada."
+    },
+    "extra_notes": {
+      "label": "¿Hay algo más que tu IA deba saber de ti?",
+      "placeholder": "Una situación especial, un tema que prefieres evitar o cómo te gusta recibir sugerencias"
     }
   },
   "assemble": {
     "previewLabel": "Tu prompt de Master Brain",
-    "previewEmpty": "Tu prompt aparece aquí a medida que respondes las rondas de arriba.",
+    "previewEmpty": "Tu prompt aparece aquí a medida que respondes las preguntas de arriba.",
     "copy": "Copiar mi prompt",
     "copied": "Copiado",
     "copiedAnnounce": "Copiado. Tu prompt está en el portapapeles.",
     "copyFailed": "No se pudo copiar en este dispositivo. Selecciona el texto de la vista previa y cópialo a mano.",
-    "locked": "Responde las preguntas obligatorias de la Ronda 1 y la Ronda 4 para desbloquear tu prompt.",
+    "locked": "Responde las preguntas obligatorias de «Tu voz» y «Tus límites», o sube tu Master Brain actual en el Paso 3, para desbloquear tu prompt.",
     "pdf": "Descargar mis respuestas (PDF)",
     "pdfWorking": "Preparando tu PDF",
     "pdfFailed": "No se pudo crear el PDF en este dispositivo. Vuelve a intentarlo o usa la opción de imprimir de tu navegador.",
@@ -377,11 +704,13 @@
     "how6": "Si digo \"escribe mi documento\", deja de preguntar y escríbelo con lo que tengas.",
     "endHeading": "CUANDO TERMINEMOS",
     "end": "Escribe mi Master Brain con la estructura de abajo, usando solo lo que te dije.",
-    "closing": "Empieza ahora con la primera pregunta."
+    "closing": "Empieza ahora con la primera pregunta.",
+    "introExisting": "Vas a entrevistarme para mejorar mi Master Brain: un documento que le enseña a la IA quién soy antes de pedirle nada. Abajo está mi versión actual. Si ya responde alguna de las preguntas, sáltala. Usa solo lo que yo te diga.",
+    "endExisting": "Escribe mi Master Brain actualizado y completo con la estructura de abajo, a partir de mi versión actual y de lo que te dije."
   },
   "clearDialog": {
     "title": "¿Borrar todas las respuestas?",
-    "body": "Esto elimina todas las respuestas guardadas en este dispositivo. No se puede deshacer.",
+    "body": "Esto elimina todas las respuestas guardadas en este dispositivo y el Master Brain que subiste. No se puede deshacer.",
     "confirm": "Sí, borrar todo",
     "cancel": "Conservar mis respuestas"
   },
@@ -390,6 +719,7 @@
     "subtitle": "Identidad primero, herramientas después",
     "event": "MasterClass | Aula Virtual SUJIS | 2 de diciembre de 2026",
     "created": "Creado el {date}",
+    "profile": "Perfil: {profile}",
     "footer": "The Creative Strategist. Built with Excellence.",
     "page": "Página {n} de {total}",
     "fileName": "mi-master-brain.pdf",
@@ -419,7 +749,6 @@
     "disclosureAlways": "Siempre digo que la IA me ayudó",
     "disclosureAsked": "Lo digo cuando me preguntan",
     "disclosureCaseByCase": "Lo decido caso por caso",
-    "businessHeading": "MI NEGOCIO",
     "biz_what": "Qué es y qué hace mi negocio",
     "biz_offers": "Lo que ofrezco",
     "biz_problem": "El problema que resuelvo, antes y después",
@@ -428,31 +757,25 @@
     "biz_promise": "Lo que prometemos y lo que nunca garantizamos",
     "biz_faq": "Preguntas frecuentes y nuestras respuestas",
     "biz_next": "El próximo paso que quiero que den",
-    "storyHeading": "MI HISTORIA",
     "story_path": "Cómo llegué hasta aquí",
     "story_turning": "Lo que cambió mi forma de pensar",
     "story_beliefs": "Creencias y pasiones que influyen en mi trabajo",
-    "proofHeading": "MI EXPERIENCIA Y MIS PRUEBAS",
     "proof_experience": "Mi experiencia real",
     "proof_education": "Mis estudios y certificaciones",
     "proof_results": "Logros que puedo demostrar",
     "proof_skills": "Habilidades, herramientas e idiomas, con mi nivel real",
-    "audienceHeading": "A QUIÉN LE HABLO",
     "aud_ideal": "Mi empleador o cliente ideal",
     "aud_needs": "Lo que les preocupa antes de encontrarme",
     "aud_value": "Lo que más valoran",
     "aud_notfit": "Con quién no quiero trabajar",
-    "directionHeading": "MI RUMBO",
     "dir_goal": "Mi meta para los próximos 12 meses",
     "dir_future": "Dónde me veo en tres a cinco años",
     "dir_strengths": "Mis fortalezas, con ejemplos",
     "dir_obstacle": "Lo que podría frenarme",
-    "signatureHeading": "MI SELLO",
     "sig_phrases": "Palabras y frases que uso mucho",
     "sig_story": "Una historia que cuento seguido",
     "sig_lesson": "Una comparación, lección o consejo que repito",
     "sig_known": "Por lo que quiero que me conozcan",
-    "aiHeading": "CÓMO QUIERO QUE ME AYUDES",
     "ai_always": "Lo que siempre debes hacer",
     "ai_tasks": "Tareas para las que te voy a usar",
     "rulesHeading": "REGLAS",
@@ -474,7 +797,85 @@
     "build9": "Mis límites: lo que la IA nunca debe hacer ni afirmar por mí y los datos que siempre debe preguntarme.",
     "build10": "Instrucciones para la IA: cómo usar este documento en cada conversación, con las reglas de abajo tal como están escritas.",
     "buildNote": "Si te di poca información para una sección, escríbela corta y marca lo que falta con [COMPLETAR: lo que falta]. Mejor corto que inventado. El documento debe tener entre 2 y 5 páginas. Termina con una lista de las afirmaciones que debo verificar.",
-    "closing": "Escribe mi Master Brain completo ahora. Al final, pregúntame qué quiero ajustar y explícame cómo guardarlo una sola vez como contexto: en un Proyecto de Claude o ChatGPT, o en un Gem de Gemini."
+    "closing": "Escribe mi Master Brain completo ahora. Al final, pregúntame qué quiero ajustar y explícame cómo guardarlo una sola vez como contexto: en un Proyecto de Claude o ChatGPT, o en un Gem de Gemini.",
+    "stu_program": "Qué estudio, dónde y en qué etapa voy",
+    "stu_interests": "Temas que me apasionan y por qué",
+    "stu_projects": "Un proyecto que me enorgullece y lo que hice yo",
+    "stu_ai_rules": "Reglas de mi escuela o mis profesores sobre la IA",
+    "edu_teach": "Qué enseño, a quién y dónde",
+    "edu_credentials": "Mis títulos, certificaciones y experiencia",
+    "edu_method": "Cómo enseño",
+    "edu_ai_rules": "Reglas de mi institución sobre la IA y los datos de mis estudiantes",
+    "pro_role": "Mi cargo y lo que hago",
+    "pro_company": "Mi empresa y lo que hace",
+    "pro_company_voice": "La voz de mi empresa",
+    "pro_ai_rules": "Reglas de mi empresa sobre la IA y la información",
+    "biz_stage": "Tiempo y etapa del negocio",
+    "biz_channels": "Dónde me encuentran mis clientes",
+    "stu_courses": "Las clases que más me han servido y lo que aprendí",
+    "stu_activities": "Lo que hago fuera de clase",
+    "stu_feedback": "Lo que otros dicen de mí",
+    "stu_help": "Cómo quiero que la IA me ayude a aprender",
+    "edu_courses": "Cursos, temas y niveles que domino",
+    "edu_outcomes": "Resultados que puedo demostrar",
+    "edu_materials": "Materiales que creo o uso",
+    "edu_challenges": "Lo que más les cuesta a mis estudiantes y cómo los ayudo",
+    "edu_beyond": "Otros roles",
+    "pro_offers": "Productos o servicios de la empresa",
+    "pro_competitors": "Competidores y en qué nos diferenciamos",
+    "pro_messages": "Misión, valores y mensajes clave",
+    "pro_work": "Lo que produzco en mi cargo",
+    "pro_team": "Con quién trabajo y para quién escribo",
+    "pro_goals": "Metas de mi cargo este año",
+    "biz_competitors": "Mi competencia y en qué soy distinto",
+    "extra_notes": "Algo más",
+    "introUpdate": "Eres un estratega de marca. Ya tengo un Master Brain: un documento base que le enseña a cualquier IA quién soy, cómo hablo, qué ofrezco y cuáles son mis límites. Abajo está mi versión actual y, si las hay, mis respuestas nuevas a un cuestionario. Vas a actualizarlo y ampliarlo. Lo voy a guardar una sola vez en mi herramienta de IA, en un Proyecto de Claude o ChatGPT o en un Gem de Gemini, para que lo use como contexto en todas mis conversaciones.",
+    "existingHeading": "MI MASTER BRAIN ACTUAL",
+    "existingNote": "Es el documento que vas a actualizar. Si trae instrucciones para la IA, consérvalas como parte del documento.",
+    "existingStart": "--- INICIO DE MI MASTER BRAIN ACTUAL ---",
+    "existingEnd": "--- FIN DE MI MASTER BRAIN ACTUAL ---",
+    "newAnswers": "MIS RESPUESTAS NUEVAS. Si alguna choca con mi Master Brain actual, usa la nueva.",
+    "extraHeading": "ALGO MÁS QUE DEBES SABER",
+    "updateNote": "Como ya tengo un Master Brain, entrégame el documento completo y actualizado, no solo los cambios. Conserva todo lo que sigue siendo cierto, aunque no te lo haya repetido, y ponlo en la sección que mejor le quede. Al final, agrega una lista corta de lo que cambiaste y por qué.",
+    "closingUpdate": "Escribe ahora mi Master Brain actualizado y completo. Al final, pregúntame qué quiero ajustar y recuérdame reemplazar la versión anterior donde la tenga guardada: en un Proyecto de Claude o ChatGPT, o en un Gem de Gemini.",
+    "profiles": {
+      "student": {
+        "line": "MI PERFIL: Estudiante. Estudio o me acabo de graduar.",
+        "heading": "MIS ESTUDIOS",
+        "step": "Mis estudios y mi rumbo: qué estudio y dónde, lo que me apasiona, mis proyectos y lo que quiero lograr al terminar.",
+        "rule": "No hagas por mí trabajos que me van a evaluar. Ayúdame a entender, a practicar y a mejorar lo que yo escribo, y respeta las reglas de mis profesores sobre la IA."
+      },
+      "educator": {
+        "line": "MI PERFIL: Educador. Enseño, doy clases o capacito a otras personas.",
+        "heading": "LO QUE ENSEÑO",
+        "step": "Lo que enseño y cómo lo enseño: materias y niveles, mis credenciales, mi método, a quién le enseño y los resultados que puedo demostrar.",
+        "rule": "Nunca uses ni me pidas nombres, notas ni datos personales de mis estudiantes, y sigue las reglas de mi institución sobre la IA."
+      },
+      "professional": {
+        "line": "MI PERFIL: Profesional. Trabajo para una empresa u organización.",
+        "heading": "MI ROL Y MI EMPRESA",
+        "step": "Mi rol y mi empresa: mi cargo y lo que produzco, qué hace la empresa, a quién sirve, sus competidores y en qué se diferencia. Incluye la voz de la empresa y explica cuándo escribo con la voz de la empresa y cuándo con la mía.",
+        "rule": "Nunca incluyas información confidencial de mi empresa, de sus clientes ni de mis compañeros, y sigue las reglas de mi empresa sobre la IA."
+      },
+      "entrepreneur": {
+        "line": "MI PERFIL: Emprendedor. Tengo un negocio, trabajo por mi cuenta o estoy empezando uno.",
+        "heading": "MI NEGOCIO",
+        "step": "Mi negocio: qué hace, lo que ofrezco, a quién le sirvo, cómo trabajo, por qué me eligen, mi competencia y el próximo paso que quiero que den mis clientes.",
+        "rule": "Nunca prometas precios, plazos ni resultados que yo no haya confirmado."
+      }
+    },
+    "modules": {
+      "school": "MI VIDA DE ESTUDIANTE",
+      "teaching": "MI ENSEÑANZA A FONDO",
+      "company": "MI EMPRESA A FONDO",
+      "business": "MI NEGOCIO A FONDO",
+      "story": "MI HISTORIA",
+      "proof": "MI EXPERIENCIA Y MIS PRUEBAS",
+      "audience": "A QUIÉN LE HABLO",
+      "direction": "MI RUMBO",
+      "signature": "MI SELLO",
+      "ai": "CÓMO QUIERO QUE ME AYUDES"
+    }
   },
   "work": {
     "title": "Ponlo a trabajar",

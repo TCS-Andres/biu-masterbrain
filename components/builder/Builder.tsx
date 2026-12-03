@@ -3,25 +3,52 @@
 import { useEffect, useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import { useAnswers } from "@/lib/answers";
-import { ROUNDS, activeModules, countAnswered, countRequired } from "@/lib/builder";
+import { PROFILE_ROUNDS, ROUNDS, activeModules, countAnswered, countRequired, requiredFields } from "@/lib/builder";
+import { roundStuck, roundTitle } from "@/lib/copy";
 import { fmt } from "@/lib/format";
 import Section from "../Section";
 import Round from "./Round";
 import DeepDive from "./DeepDive";
 import DeepInvite from "./DeepInvite";
 import DictationNote from "./DictationNote";
+import ProfilePicker from "./ProfilePicker";
 import LevelPicker from "./LevelPicker";
+import ExistingBrain from "./ExistingBrain";
+import Extra from "./Extra";
 import Assemble from "./Assemble";
 
 export default function Builder() {
   const { t } = useI18n();
-  const { answers, settings, storageOk, saveCount } = useAnswers();
+  const { answers, settings, existing, storageOk, saveCount } = useAnswers();
   const b = t.builder;
-  const { done, total } = countRequired(answers);
+  const profile = settings.profile;
+  const { done, total } = countRequired(answers, requiredFields(profile));
   const pct = Math.round((done / total) * 100);
   const progressText = fmt(b.progress, { done, total });
   const full = settings.level === "full";
   const deep = countAnswered(answers, activeModules(settings).flatMap((m) => m.fields));
+
+  // The profile's own round comes first, then the four rounds from class.
+  const rounds = [
+    ...(profile
+      ? [
+          {
+            key: "profile",
+            title: t.profiles[profile].roundTitle,
+            stuck: t.profiles[profile].roundStuck,
+            note: t.profiles[profile].note,
+            fields: PROFILE_ROUNDS[profile],
+          },
+        ]
+      : []),
+    ...ROUNDS.map((r) => ({
+      key: r.key,
+      title: roundTitle(t, r.key),
+      stuck: roundStuck(t, profile, r.key),
+      note: "",
+      fields: r.fields,
+    })),
+  ];
 
   // Announce autosave once typing pauses, not on every keystroke.
   const [savedLive, setSavedLive] = useState("");
@@ -34,7 +61,7 @@ export default function Builder() {
     };
   }, [saveCount, b.saved]);
 
-  const hasAny = Object.keys(answers).length > 0;
+  const hasAny = Object.keys(answers).length > 0 || Boolean(existing);
 
   return (
     <Section id="builder" title={b.title}>
@@ -46,7 +73,9 @@ export default function Builder() {
         {b.privacy}
       </p>
 
+      <ProfilePicker />
       <LevelPicker />
+      <ExistingBrain />
       <DictationNote />
 
       <div className="mt-8">
@@ -86,11 +115,12 @@ export default function Builder() {
       </div>
 
       <div className="mt-8 space-y-6">
-        {ROUNDS.map((r) => (
-          <Round key={r.key} round={r} />
+        {rounds.map((r, i) => (
+          <Round key={r.key} n={i + 1} title={r.title} stuck={r.stuck} note={r.note} fields={r.fields} />
         ))}
         {full ? <DeepDive /> : <DeepInvite />}
-        <Assemble />
+        <Extra />
+        <Assemble n={rounds.length + 1} />
       </div>
     </Section>
   );
