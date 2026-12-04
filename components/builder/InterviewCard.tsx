@@ -9,7 +9,7 @@ import CopyButton from "../CopyButton";
 /** Copies a prompt that has AI ask the missing questions and then write the document. */
 export default function InterviewCard() {
   const { t } = useI18n();
-  const { answers, settings } = useAnswers();
+  const { answers, settings, existing } = useAnswers();
   const i = t.interview;
   const left = missingQuestions(answers, t, settings).length;
   return (
@@ -19,7 +19,7 @@ export default function InterviewCard() {
       <p className="mt-3 text-sm font-bold text-yellow">{left ? fmt(i.pending, { n: left }) : i.none}</p>
       <div className="mt-4">
         <CopyButton
-          getText={() => buildInterviewPrompt(answers, t, settings)}
+          getText={() => buildInterviewPrompt(answers, t, settings, existing?.text ?? "")}
           label={i.copy}
           copiedLabel={i.copied}
           announce={i.copiedAnnounce}

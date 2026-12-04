@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p ${PORT:-3011}",
-    "build": "next build",
+    "dev": "node scripts/copy-pdf-worker.mjs && next dev -p ${PORT:-3011}",
+    "build": "node scripts/copy-pdf-worker.mjs && next build",
     "start": "next start -p ${PORT:-3011}",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
@@ -15,6 +15,7 @@
     "@vercel/analytics": "^2.0.1",
     "jspdf": "^4.2.1",
     "next": "^16.4.6",
+    "pdfjs-dist": "6.5.438",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

@@ -2,28 +2,40 @@
 
 import { useI18n } from "@/lib/i18n";
 import { useAnswers } from "@/lib/answers";
-import { countRequired, type RoundDef } from "@/lib/builder";
+import { countRequired, type FieldDef } from "@/lib/builder";
 import { fmt } from "@/lib/format";
 import Field from "./Field";
 import StuckTip from "./StuckTip";
 
-export default function Round({ round }: { round: RoundDef }) {
+/** One numbered round: the profile's own round or one of the four from class. */
+export default function Round({
+  n,
+  title,
+  stuck,
+  fields,
+  note,
+}: {
+  n: number;
+  title: string;
+  stuck: string;
+  fields: FieldDef[];
+  /** A privacy reminder shown above the questions, when the round has one. */
+  note?: string;
+}) {
   const { t } = useI18n();
   const { answers } = useAnswers();
   const b = t.builder;
-  const titles = { voice: b.round1Title, values: b.round2Title, vp: b.round3Title, limits: b.round4Title };
-  const stuck = { voice: b.round1Stuck, values: b.round2Stuck, vp: b.round3Stuck, limits: b.round4Stuck };
-  const { done, total } = countRequired(answers, round.fields);
+  const { done, total } = countRequired(answers, fields);
   const complete = done === total;
-  const headingId = "round-" + round.n + "-title";
+  const headingId = "round-" + n + "-title";
 
   return (
     <div role="group" aria-labelledby={headingId} className="rounded-3xl border border-mist bg-white p-5 shadow-[0_1px_0_rgba(28,25,42,0.04)] sm:p-8">
       <div className="flex flex-wrap items-start justify-between gap-3 border-b border-mist pb-5">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[0.14em] text-ink">{fmt(b.roundLabel, { n: round.n })}</p>
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-ink">{fmt(b.roundLabel, { n })}</p>
           <h3 id={headingId} className="mt-1 text-2xl font-bold text-navy">
-            {titles[round.key]}
+            {title}
           </h3>
         </div>
         <span
@@ -41,13 +53,15 @@ export default function Round({ round }: { round: RoundDef }) {
         </span>
       </div>
 
+      {note && <p className="mt-6 rounded-2xl bg-mist px-4 py-3 text-[15px] leading-relaxed text-navy">{note}</p>}
+
       <div className="mt-6 space-y-7">
-        {round.fields.map((f) => (
+        {fields.map((f) => (
           <Field key={f.id} def={f} />
         ))}
       </div>
 
-      <StuckTip text={stuck[round.key]} />
+      <StuckTip text={stuck} />
     </div>
   );
 }

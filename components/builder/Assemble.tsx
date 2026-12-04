@@ -11,13 +11,16 @@ import ClearDialog from "./ClearDialog";
 import InterviewCard from "./InterviewCard";
 import ToolTabs from "./ToolTabs";
 
-export default function Assemble() {
+/** The last round: preview, copy and download. n follows the rounds above it. */
+export default function Assemble({ n }: { n: number }) {
   const { t, lang } = useI18n();
-  const { answers, settings, clearAll } = useAnswers();
+  const { answers, settings, existing, clearAll } = useAnswers();
   const a = t.assemble;
-  const prompt = useMemo(() => buildPrompt(answers, t, settings), [answers, t, settings]);
-  const unlocked = canCopyPrompt(answers);
-  const hasAny = Object.values(answers).some((v) => (v ?? "").trim());
+  const current = existing?.text ?? "";
+  const prompt = useMemo(() => buildPrompt(answers, t, settings, current), [answers, t, settings, current]);
+  const unlocked = canCopyPrompt(answers, Boolean(current.trim()));
+  const hasAny = Object.values(answers).some((v) => (v ?? "").trim()) || Boolean(existing);
+  const headingId = "round-" + n + "-title";
   const hasVisible = hasActiveAnswers(answers, settings);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [pdfState, setPdfState] = useState<"idle" | "working" | "err">("idle");
@@ -35,10 +38,10 @@ export default function Assemble() {
   }
 
   return (
-    <div role="group" aria-labelledby="round-5-title" className="on-dark rounded-3xl bg-navy p-5 text-white sm:p-8">
+    <div role="group" aria-labelledby={headingId} className="on-dark rounded-3xl bg-navy p-5 text-white sm:p-8">
       <div className="border-b border-white/10 pb-5">
-        <p className="text-xs font-bold uppercase tracking-[0.14em] text-orange">{fmt(t.builder.roundLabel, { n: 5 })}</p>
-        <h3 id="round-5-title" className="mt-1 text-2xl font-bold">
+        <p className="text-xs font-bold uppercase tracking-[0.14em] text-orange">{fmt(t.builder.roundLabel, { n })}</p>
+        <h3 id={headingId} className="mt-1 text-2xl font-bold">
           {t.builder.round5Title}
         </h3>
       </div>

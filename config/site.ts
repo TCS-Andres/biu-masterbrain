@@ -26,8 +26,13 @@ export const EXAMPLE_PDFS = {
 /** Search engines stay out unless NEXT_PUBLIC_NOINDEX is explicitly "false". */
 export const NOINDEX = process.env.NEXT_PUBLIC_NOINDEX !== "false";
 
+/** The pdf.js worker, copied from pdfjs-dist by scripts/copy-pdf-worker.mjs. */
+export const PDF_WORKER_URL = "/vendor/pdf.worker.min.mjs";
+
 /** One localStorage key holds every answer. */
 export const STORAGE_KEY = "biu_masterbrain_v1";
+/** An uploaded or pasted Master Brain, kept apart from the answers because it can be long. */
+export const EXISTING_KEY = "biu_masterbrain_existing_v1";
 export const LANG_KEY = "biu_masterbrain_lang";
 
 export const SECTION_IDS = [

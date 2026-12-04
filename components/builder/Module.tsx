@@ -36,9 +36,7 @@ export default function Module({ def, n }: { def: ModuleDef; n: number }) {
         </span>
       </summary>
       <div className="border-t border-mist p-5 sm:p-8">
-        {def.key === "business" && (
-          <p className="mb-7 rounded-2xl bg-mist px-4 py-3 text-[15px] leading-relaxed text-navy">{b.businessPrivacy}</p>
-        )}
+        {copy.note && <p className="mb-7 rounded-2xl bg-mist px-4 py-3 text-[15px] leading-relaxed text-navy">{copy.note}</p>}
         <div className="space-y-7">
           {def.fields.map((f) => (
             <Field key={f.id} def={f} hideOptional />

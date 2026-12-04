@@ -3,14 +3,15 @@
 import { useI18n } from "@/lib/i18n";
 import { useAnswers } from "@/lib/answers";
 import { DISCLOSURE_OPTIONS, type FieldDef } from "@/lib/builder";
+import { fieldCopy } from "@/lib/copy";
 
 const inputBase =
   "mt-2.5 w-full rounded-xl border border-muted bg-white px-3.5 py-3 text-base text-navy placeholder:text-ink/80 transition focus:border-blue focus:outline-none focus:ring-2 focus:ring-blue/30";
 
 export default function Field({ def, hideOptional = false }: { def: FieldDef; hideOptional?: boolean }) {
   const { t } = useI18n();
-  const { answers, setAnswer } = useAnswers();
-  const copy = t.fields[def.id];
+  const { answers, setAnswer, settings } = useAnswers();
+  const copy = fieldCopy(t, settings.profile, def.id);
   const id = "f-" + def.id;
   const value = answers[def.id] ?? "";
 

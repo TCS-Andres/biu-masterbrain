@@ -2,14 +2,13 @@
 
 import { useI18n } from "@/lib/i18n";
 import { useAnswers } from "@/lib/answers";
-import { modulesForPath, type Path } from "@/lib/builder";
-import ChoiceCards from "./ChoiceCards";
+import { modulesFor } from "@/lib/builder";
 import Module from "./Module";
 
-/** The Full version: who it is for, then one collapsible module per topic. */
+/** The Full version: the profile's own module first, then one collapsible module per topic. */
 export default function DeepDive() {
   const { t } = useI18n();
-  const { settings, setSettings } = useAnswers();
+  const { settings } = useAnswers();
   const b = t.builder;
   return (
     <div role="group" aria-labelledby="deep-title" className="space-y-5">
@@ -18,20 +17,15 @@ export default function DeepDive() {
           {b.deepTitle}
         </h3>
         <p className="mt-2 max-w-prose leading-relaxed text-ink">{b.deepIntro}</p>
-        <div className="mt-6">
-          <ChoiceCards<Path>
-            name="path"
-            legend={b.pathLegend}
-            value={settings.path}
-            onChange={(path) => setSettings({ path })}
-            options={[
-              { value: "personal", title: b.pathPersonal, body: b.pathPersonalBody },
-              { value: "business", title: b.pathBusiness, body: b.pathBusinessBody },
-            ]}
-          />
-        </div>
+        {!settings.profile && (
+          <p className="mt-3 max-w-prose text-[15px] font-medium text-navy">
+            <a href="#profile-picker" className="underline underline-offset-4 hover:text-blue">
+              {b.deepNoProfile}
+            </a>
+          </p>
+        )}
       </div>
-      {modulesForPath(settings.path).map((m, i) => (
+      {modulesFor(settings.profile).map((m, i) => (
         <Module key={m.key} def={m} n={i + 1} />
       ))}
     </div>
