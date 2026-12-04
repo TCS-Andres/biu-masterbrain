@@ -26,6 +26,14 @@ export default function Hero() {
       />
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pb-16 pt-12 sm:px-8 sm:pb-24 sm:pt-20 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-center lg:gap-16">
         <div>
+          <a
+            href="#opinion"
+            className="mb-7 inline-flex min-h-[40px] items-center gap-2 rounded-full border border-orange/60 bg-white/[0.06] px-4 py-2 text-sm font-semibold text-white transition hover:border-orange hover:bg-white/10"
+          >
+            <span aria-hidden className="h-2 w-2 shrink-0 rounded-full bg-orange" />
+            {t.hero.feedbackLink}
+            <span aria-hidden>→</span>
+          </a>
           <p className="text-xs font-bold uppercase tracking-[0.14em] text-orange sm:text-sm">{t.hero.eyebrow}</p>
           <h1 id="hero-title" className="mt-5 text-[2.5rem] font-bold leading-[1.05] sm:text-6xl lg:text-7xl">
             {t.hero.title}

@@ -108,7 +108,7 @@ Before the page, a wall asks for a name and an email. It is lead capture, not a 
 
 ## Questions board
 
-The last section lets visitors post a question, with a name or anonymously, and shows every question to everyone, newest first. It refreshes every 15 seconds.
+Section 08 lets visitors post a question, with a name or anonymously, and shows every question to everyone, newest first. It refreshes every 15 seconds.
 
 - Questions live in the TCS-HQ Supabase project, table `public.class_questions` (HQ migration `0030_class_questions.sql`).
 - The page reads and writes only through its own route, `app/api/questions/route.ts`, with the project's anon key. Row level security lets that key add a question to this board and read visible questions. It cannot edit, delete, hide or backdate one, and it cannot read anything else in HQ.
@@ -117,6 +117,16 @@ The last section lets visitors post a question, with a name or anonymously, and 
 - No IP address, email or device data is stored. Question text is never sent to analytics or logs.
 - Environment variables: `SUPABASE_URL` and `SUPABASE_ANON_KEY` (see below). Without them the board says it is unavailable and the rest of the page works.
 - The board is tied to one event, `QUESTIONS_EVENT` in `lib/questions.ts`. A new class needs a new event id here and in the table's insert policy.
+
+## Feedback and LinkedIn
+
+Section 09 ("Tu opinión") asks for private feedback after the class. The hero links to it (`#opinion`), so the follow-up email can too.
+
+- The form asks for a 1 to 5 rating (the only required answer), whether they built their Master Brain, what was most useful, what to improve, a one or two sentence testimonial, an optional name and role, and whether Andres may quote the testimonial: with their name, without it, or not at all (the default).
+- Answers go to the TCS-HQ Supabase table `public.class_feedback` (HQ migration `0032_class_feedback.sql`) through `app/api/feedback/route.ts`. The anon key can only insert there; nobody can read feedback from a browser. Read it in the Supabase table editor. Each row keeps `quote` and `consent_version` (`FEEDBACK_CONSENT_VERSION` in `lib/feedback.ts`); change that version when the permission wording changes.
+- Nothing from this form is shown on the page, sent to analytics or logged. No IP address, email or device data is stored.
+- After sending, everyone sees the same LinkedIn step, whatever their rating: their testimonial ready to copy for a recommendation (with the steps, since LinkedIn only lets connections recommend), and a draft post they can edit and copy. LinkedIn does not take text in a link, so nothing is posted for them. The browser remembers the testimonial (`biu_masterbrain_feedback_v1` in localStorage) so the step is still there after a reload.
+- Links live in `config/site.ts`: `LINKEDIN_URL` (also shown in "¿Quién es Andrés?") and `LINKEDIN_POST_URL`.
 
 ## BIU logo
 

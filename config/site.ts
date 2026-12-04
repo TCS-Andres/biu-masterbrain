@@ -12,6 +12,12 @@ export const WEBSITE_URL = "https://www.mycreativestrategist.com";
 export const WEBSITE_LABEL = "mycreativestrategist.com";
 export const CONTACT_EMAIL = "andres@mycreativestrategist.com";
 
+/** Andres' LinkedIn profile, from his own site (itsandresdiaz.com). */
+export const LINKEDIN_URL = "https://www.linkedin.com/in/andresediaz/";
+export const LINKEDIN_LABEL = "in/andresediaz";
+/** Opens the LinkedIn post composer. People paste the draft themselves; LinkedIn does not take text in the link. */
+export const LINKEDIN_POST_URL = "https://www.linkedin.com/feed/?shareActive=true";
+
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://biu-masterbrain.vercel.app";
 
 /** Andres' affiliate link. The note next to it says so, keep both together. */
@@ -44,5 +50,6 @@ export const SECTION_IDS = [
   "andres",
   "agenda",
   "preguntas",
+  "opinion",
 ] as const;
 export type SectionId = (typeof SECTION_IDS)[number];
